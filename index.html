@@ -4,377 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Karan Verma</title>
-<meta name="description" content="Karan Verma, COO of Wirality. Twelve years of building things with great teams, from tax ledgers to digital strategy and distribution, told as a game in six chapters.">
-<meta property="og:title" content="Karan Verma: a marketer's journey in six chapters">
-<meta property="og:description" content="COO of Wirality. Digital strategy, media and distribution for Truecaller, Fantasy Akhada, CRED, Osmo and 40+ brands.">
+<meta name="description" content="Karan Verma, COO of Wirality. Finance, then performance marketing, then everything else. Six chapters, 2014 to now.">
+<meta property="og:title" content="Karan Verma · Six chapters">
+<meta property="og:description" content="COO of Wirality. Strategy, media and distribution for Truecaller, Fantasy Akhada, CRED, Osmo and 40+ brands.">
 <meta property="og:image" content="face.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#17100a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2317100a'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23f1d27a' font-family='Georgia'%3EKV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0b0a'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23e9e2d2' font-family='Georgia'%3EKV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rye&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: an open-world Western game, told in first person; the career is the story mode
-   IDEA a frontier game's UI: title screen, pause menu, territory map, chapter cards, journal pages, missions with medals, compendium, wanted poster
-   PICTURE the hand-drawn territory map, finance flats to Wirality town, one trail joining six chapters
-   COLOUR parchment, iron-gall ink, rust red, medal gold; leather-dark menus; one palette in both themes
-   TYPE Rye for titles, IM Fell English for journal text, IM Fell English SC for labels
-   LAYOUT title screen full height; sticky HUD with trail progress; sections stack; phone keeps the same order */
-:root{color-scheme:light;--pap:#eadcbd;--pap2:#e0cfa9;--ink:#2a1c10;--soft:#5e4a35;--rust:#8e2b17;--gold:#c79a32;--gold2:#f1d27a;--lea:#17100a;--lea2:#2a1d12;--line:#b9a37a}
+/* VOICE a Western game's menus: quiet, terse, first person only where it's personal
+   IDEA the pause menu, story log and mission-complete screens of an open-world Western
+   PICTURE the title-screen sunset, then a parchment map; everything else is dark UI with one red selection bar
+   COLOUR near-black panels, bone-white text, one red for selection, gold only for medals; parchment for map and notes
+   TYPE Rye for titles, IM Fell English for text, IM Fell English SC for labels and prompts
+   LAYOUT title screen; sticky HUD; main mission; map; six chapters (note left, mission list right); progress; compendium; contact */
+:root{color-scheme:dark;--bg:#0c0b0a;--bg2:#151311;--ink:#e9e2d2;--soft:#9c9384;--line:#2c2823;--red:#a3251c;--red2:#c3352a;--pap:#e7dcc2;--pink:#2a1c10}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--pap);color:var(--ink);font:18px/1.55 "IM Fell English",Georgia,serif;overflow-x:clip}
-h1,h2,h3{font-family:Rye,Georgia,serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:.01em;text-wrap:balance}
-.sc{font-family:"IM Fell English SC",Georgia,serif;letter-spacing:.06em}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "IM Fell English",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Rye,Georgia,serif;font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
+.sc{font-family:"IM Fell English SC",Georgia,serif;letter-spacing:.08em}
 p{margin:0 0 .8em}
 a{color:inherit}
 button{font:inherit;color:inherit}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.press{transition:transform .12s ease,box-shadow .12s ease,background-color .15s ease,color .15s ease}
-.press:active{transform:translateY(2px) scale(.98)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.press{transition:background-color .15s,color .15s,transform .12s}
+.press:active{transform:scale(.98)}
+.key{display:inline-grid;place-items:center;min-width:24px;height:22px;padding:0 6px;border:1px solid #6d665b;border-radius:3px;font:13px/1 "IM Fell English SC",serif;color:var(--ink);background:#1d1a17;margin-right:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.title{position:relative;min-height:min(100svh,900px);background:var(--lea);color:var(--pap);display:grid;align-items:end;overflow:hidden}
+.title{position:relative;min-height:min(100svh,880px);display:grid;align-items:end;overflow:hidden;background:#120a05}
 .title>svg{position:absolute;inset:0;width:100%;height:100%}
-.title .in{position:relative;padding:0 max(6vw,18px) clamp(40px,9vh,90px);max-width:1200px}
-.title .pre{color:var(--gold2);font-size:18px}
-.title h1{font-size:clamp(56px,11vw,140px);color:#f4e6c6;text-shadow:0 4px 0 #000;margin:8px 0 6px}
-.title .sub{font-size:clamp(19px,2.2vw,24px);font-style:italic;color:#e7d6b0;margin-bottom:28px;max-width:44ch}
-.menu{list-style:none;margin:0;padding:0;display:grid;gap:4px;max-width:360px}
-.menu a{display:flex;align-items:center;gap:12px;font-family:"IM Fell English SC",serif;font-size:24px;letter-spacing:.06em;text-decoration:none;color:#cdbb95;padding:6px 0;min-height:44px}
-.menu a::before{content:"";width:0;height:2px;background:var(--rust);transition:width .2s}
-.menu a:hover,.menu a:focus-visible,.menu a.on{color:#fff}
-.menu a:hover::before,.menu a:focus-visible::before,.menu a.on::before{width:28px}
-.menu a small{font-size:15px;color:#a89571;letter-spacing:.02em}
-.tin{position:absolute;right:max(6vw,18px);top:clamp(40px,10vh,110px);margin:0;width:clamp(180px,20vw,260px);background:#e9d7ad;padding:10px 10px 6px;box-shadow:0 16px 30px rgba(0,0,0,.55);transform:rotate(3deg);transition:transform .3s}
-.tin:hover{transform:rotate(0deg) scale(1.03)}
-.tin img{display:block;width:100%;height:auto;border:1px solid #3a2412}
-.tin figcaption{color:#3a2412;text-align:center;font-size:15px;padding-top:6px}
-.title .hint{position:absolute;right:max(6vw,18px);bottom:clamp(40px,9vh,90px);color:#a89571;font-size:16px;animation:bob 2s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(6px)}}
-@media(max-width:860px){.tin{display:none}}
-@media(max-width:640px){.title .hint{display:none}}
+.title::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,6,4,.85),rgba(8,6,4,.25) 55%,transparent)}
+.title .in{position:relative;z-index:1;padding:0 max(6vw,18px) clamp(40px,10vh,96px);max-width:640px}
+.title h1{font-size:clamp(52px,9vw,112px);color:#f1eadb}
+.title .sub{font-size:clamp(18px,2vw,21px);color:#cfc6b4;margin:12px 0 30px;max-width:34ch}
+.menu{list-style:none;margin:0;padding:0;display:grid;gap:2px;max-width:340px}
+.menu a{display:flex;align-items:center;justify-content:space-between;font-family:"IM Fell English SC",serif;font-size:22px;letter-spacing:.08em;text-decoration:none;color:#bdb4a3;padding:6px 14px;min-height:46px}
+.menu a small{font-size:14px;color:#8d8576;letter-spacing:.04em}
+.menu a:hover,.menu a:focus-visible,.menu a.on{color:#fff;background:linear-gradient(90deg,var(--red),rgba(163,37,28,.15));outline:none}
+.menu a:hover small,.menu a.on small{color:#f0d7d2}
+.prompts{position:absolute;z-index:1;right:max(6vw,18px);bottom:clamp(40px,10vh,96px);display:flex;gap:18px;color:#cfc6b4;font-size:15px}
+@media(max-width:700px){.prompts{display:none}}
 </style>
 <header class="title" id="top">
   <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0f0a"/><stop offset=".55" stop-color="#6e2a14"/><stop offset=".8" stop-color="#c3672a"/><stop offset="1" stop-color="#e8a458"/></linearGradient>
-      <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe3a0"/><stop offset=".6" stop-color="#f5b860"/><stop offset="1" stop-color="#f5b860" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140b07"/><stop offset=".55" stop-color="#5e2312"/><stop offset=".82" stop-color="#b85d26"/><stop offset="1" stop-color="#e0994f"/></linearGradient>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe0a0"/><stop offset=".6" stop-color="#f0b05a"/><stop offset="1" stop-color="#f0b05a" stop-opacity="0"/></radialGradient>
     </defs>
     <rect width="1600" height="900" fill="url(#sky)"/>
-    <circle cx="1120" cy="600" r="230" fill="url(#sun)" opacity=".9"/>
-    <circle cx="1120" cy="600" r="88" fill="#ffd98a"/>
-    <path d="M0 640 L120 560 L210 600 L330 500 L440 590 L560 520 L700 610 L820 540 L960 620 L1080 560 L1210 610 L1330 520 L1460 590 L1600 540 V900 H0Z" fill="#7a3a1c" opacity=".75"/>
-    <path d="M0 700 L150 640 L260 690 L400 610 L520 680 L660 630 L790 700 L930 650 L1060 710 L1200 640 L1340 700 L1480 650 L1600 690 V900 H0Z" fill="#4a2312"/>
-    <path d="M0 780 C200 740 360 770 520 750 C700 728 860 790 1060 760 C1240 734 1420 780 1600 755 V900 H0Z" fill="#24130a"/>
-    <g fill="#120a05"><path d="M1290 760 v-70 h-10 v-12 h10 v-22 c0-8 14-8 14 0 v22 h10 v12 h-10 v70z"/><path d="M1350 768 v-52 c0-8 12-8 12 0 v20 h8 v-28 c0-8 12-8 12 0 v60z"/>
-    <path d="M300 770 q8-34 20-40 q6-10 20-8 l26 8 q14 2 18 14 l4 26 h-8 l-4-18 l-6 2 v18 h-8 v-16 h-26 v16 h-8 v-18 l-6-2 l-4 18 h-8z"/><path d="M332 728 q-2-18 10-22 q10 0 10 14z"/></g>
-    <g fill="none" stroke="#120a05" stroke-width="3"><path d="M520 300 q10-10 20 0 q10-10 20 0"/><path d="M580 340 q8-8 16 0 q8-8 16 0"/><path d="M470 360 q7-7 14 0 q7-7 14 0"/></g>
+    <circle cx="1150" cy="610" r="220" fill="url(#sun)" opacity=".85"/>
+    <circle cx="1150" cy="610" r="80" fill="#ffd88a"/>
+    <path d="M0 640 L120 560 L210 600 L330 500 L440 590 L560 520 L700 610 L820 540 L960 620 L1080 560 L1210 610 L1330 520 L1460 590 L1600 540 V900 H0Z" fill="#6e321a" opacity=".75"/>
+    <path d="M0 700 L150 640 L260 690 L400 610 L520 680 L660 630 L790 700 L930 650 L1060 710 L1200 640 L1340 700 L1480 650 L1600 690 V900 H0Z" fill="#40200f"/>
+    <path d="M0 780 C200 740 360 770 520 750 C700 728 860 790 1060 760 C1240 734 1420 780 1600 755 V900 H0Z" fill="#1c0f07"/>
+    <g fill="#0e0804"><path d="M1290 760 v-70 h-10 v-12 h10 v-22 c0-8 14-8 14 0 v22 h10 v12 h-10 v70z"/><path d="M1350 768 v-52 c0-8 12-8 12 0 v20 h8 v-28 c0-8 12-8 12 0 v60z"/>
+    <path d="M940 772 q8-34 20-40 q6-10 20-8 l26 8 q14 2 18 14 l4 26 h-8 l-4-18 l-6 2 v18 h-8 v-16 h-26 v16 h-8 v-18 l-6-2 l-4 18 h-8z"/><path d="M972 730 q-2-18 10-22 q10 0 10 14z"/></g>
   </svg>
   <div class="in">
-    <div class="pre sc">A marketer's journey in six chapters</div>
     <h1>Karan Verma</h1>
-    <p class="sub">Started in finance, found my way into marketing, and now help run Wirality as COO. I like building things and solving problems, with a great team around me.</p>
+    <p class="sub">Finance, then performance marketing, then everything else. COO at Wirality, Bengaluru.</p>
     <ul class="menu" id="menu">
-      <li><a href="#mainmission" class="on">Story mode</a></li>
-      <li><a href="#map">The territory <small>map</small></a></li>
+      <li><a href="#mainmission" class="on">Story <small>start</small></a></li>
+      <li><a href="#map">Map</a></li>
       <li><a href="#ch6">Continue <small>Chapter VI</small></a></li>
       <li><a href="#comp">Compendium</a></li>
-      <li><a href="#wanted">Wanted <small>contact</small></a></li>
-      <li><a href="https://wirality.co/" target="_blank" rel="noopener">Wirality <small>↗</small></a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
-  <figure class="tin"><img src="face.jpg" alt="Karan Verma" width="420" height="420"><figcaption class="sc">K. Verma · Bengaluru</figcaption></figure>
-  <span class="hint sc" aria-hidden="true">Scroll to ride on ↓</span>
+  <div class="prompts sc" aria-hidden="true"><span><span class="key">↑↓</span>Select</span><span><span class="key">M</span>Menu</span></div>
 </header>
 
 <style>
-.hud{position:sticky;top:0;z-index:30;background:var(--lea);color:var(--pap);border-bottom:2px solid var(--rust)}
-.hud .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;min-height:58px;padding-block:6px}
-.hud .l{display:flex;align-items:center;gap:12px;min-width:0}
-.mbtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid #6b5236;background:var(--lea2);color:#f4e6c6;cursor:pointer;font-family:"IM Fell English SC",serif;font-size:17px;letter-spacing:.06em;white-space:nowrap}
-.mbtn:hover{background:#3a2818;border-color:var(--gold)}
-.mbtn i{display:grid;gap:3px;width:16px}.mbtn i b{display:block;height:2px;background:currentColor}
-.hud .chap{font-size:16px;color:#e7d6b0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hud .chap b{font-family:Rye,serif;font-weight:400;color:var(--gold2);margin-right:8px}
-.cores{display:flex;align-items:center;gap:14px}
-.core{display:flex;align-items:center;gap:6px;font-size:14px;color:#cdbb95}
-.core svg{width:30px;height:30px}
-.cash{font-family:Rye,serif;color:#9fd18a;font-size:17px;white-space:nowrap}
-.trail{height:3px;background:#3a2818}.trail i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rust),var(--gold2))}
-@media(max-width:900px){.core span{display:none}}
-@media(max-width:640px){.cores .core{display:none}.hud .chap{font-size:14px}}
-@media(max-width:480px){.cash{display:none}}
+.hud{position:sticky;top:0;z-index:30;background:rgba(10,9,8,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hud .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
+.hud .l{display:flex;align-items:center;gap:14px;min-width:0}
+.mbtn{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 12px;border:1px solid #4a443c;background:transparent;cursor:pointer;font-family:"IM Fell English SC",serif;font-size:16px;letter-spacing:.08em;white-space:nowrap}
+.mbtn:hover{background:var(--red);border-color:var(--red)}
+.hud .chap{font-size:16px;color:#cfc6b4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud .chap b{font-family:"IM Fell English SC",serif;font-weight:400;color:var(--soft);margin-right:10px;letter-spacing:.08em}
+.cores{display:flex;gap:10px}
+.core{width:26px;height:26px}
+.trail{height:2px;background:#221f1b}.trail i{display:block;height:100%;width:0;background:var(--red2)}
+@media(max-width:560px){.cores{display:none}}
 </style>
 <div class="hud" id="hud">
   <div class="wrap">
-    <div class="l"><button class="mbtn press" id="openMenu" aria-haspopup="dialog" aria-controls="pause"><i aria-hidden="true"><b></b><b></b><b></b></i>Menu</button><div class="chap" id="hudc" aria-live="polite"><b>Main mission</b>Growing Wirality</div></div>
-    <div class="cores">
-      <div class="core" title="Performance core"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#4a3624" stroke-width="4"/><circle cx="15" cy="15" r="12" fill="none" stroke="#e8d9b5" stroke-width="4" stroke-dasharray="75.4" transform="rotate(-90 15 15)"/><path d="M10 18l4-5 3 3 4-6" stroke="#e8d9b5" stroke-width="2" fill="none"/></svg><span class="sc">Performance</span></div>
-      <div class="core" title="Brand core"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#4a3624" stroke-width="4"/><circle cx="15" cy="15" r="12" fill="none" stroke="#e8d9b5" stroke-width="4" stroke-dasharray="75.4" transform="rotate(-90 15 15)"/><circle cx="15" cy="15" r="4" fill="#e8d9b5"/></svg><span class="sc">Brand</span></div>
-      <div class="core" title="Social core"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#4a3624" stroke-width="4"/><circle cx="15" cy="15" r="12" fill="none" stroke="#e8d9b5" stroke-width="4" stroke-dasharray="75.4" transform="rotate(-90 15 15)"/><path d="M9 20c2-4 10-4 12 0" stroke="#e8d9b5" stroke-width="2" fill="none"/><circle cx="15" cy="12" r="2.6" fill="#e8d9b5"/></svg><span class="sc">Social</span></div>
-      <div class="cash">COO · Wirality</div>
+    <div class="l"><button class="mbtn press" id="openMenu" aria-haspopup="dialog" aria-controls="pause"><span class="key" style="margin:0">M</span>Menu</button><div class="chap" id="hudc" aria-live="polite"><b>Main mission</b>Growing Wirality</div></div>
+    <div class="cores" aria-hidden="true">
+      <svg class="core" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#e9e2d2" stroke-width="3"/><path d="M10 18l4-5 3 3 4-6" stroke="#e9e2d2" stroke-width="2" fill="none"/></svg>
+      <svg class="core" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#e9e2d2" stroke-width="3"/><circle cx="15" cy="15" r="4" fill="#e9e2d2"/></svg>
+      <svg class="core" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#e9e2d2" stroke-width="3"/><path d="M9 20c2-4 10-4 12 0" stroke="#e9e2d2" stroke-width="2" fill="none"/><circle cx="15" cy="12" r="2.6" fill="#e9e2d2"/></svg>
     </div>
   </div>
   <div class="trail" aria-hidden="true"><i id="trail"></i></div>
 </div>
 
 <style>
-.main{background:var(--lea2);color:var(--pap);border-bottom:2px solid var(--rust)}
-.main .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(22px,4vw,56px);align-items:center;padding-block:clamp(34px,5vw,64px)}
-.main .tag{font-family:"IM Fell English SC",serif;color:var(--gold2);font-size:18px;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
-.main h2{font-size:clamp(34px,5vw,60px);color:#f4e6c6;margin:10px 0 12px}
-.main p{color:#e2d1ab;font-size:19px;max-width:46ch}
-.main .aside{font-size:17px;color:#cdbb95;font-style:italic}
-.go{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;background:var(--rust);color:#fff;font-family:"IM Fell English SC",serif;font-size:19px;text-decoration:none;border:0;cursor:pointer}
-.go:hover{background:#a8361f}
-.mst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#4a3624;border:2px solid #4a3624}
-.mst a{background:var(--lea);padding:18px 20px;text-decoration:none;display:block}
-.mst a:hover{background:#21170e}
-.mst b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(26px,3.4vw,40px);color:var(--gold2)}
-.mst span{color:#cdbb95;font-size:16px}
-@media(max-width:820px){.main .wrap{grid-template-columns:minmax(0,1fr)}}
+.sec{padding:clamp(48px,6vw,88px) 0;border-bottom:1px solid var(--line)}
+.lab{font-family:"IM Fell English SC",serif;letter-spacing:.12em;color:var(--soft);font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.lab::after{content:"";flex:1;height:1px;background:var(--line)}
+.main .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.main h2{font-size:clamp(36px,5vw,58px);margin-bottom:16px}
+.main p{color:#cfc6b4;max-width:44ch}
+.main .aside{color:var(--soft);font-style:italic}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;background:var(--red);color:#fff;font-family:"IM Fell English SC",serif;font-size:18px;letter-spacing:.06em;text-decoration:none;border:0;cursor:pointer;margin-top:6px}
+.go:hover{background:var(--red2)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px;border-bottom:1px solid var(--line);text-decoration:none}
+.list a:hover,.list a:focus-visible{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12));outline:none}
+.list b{font-family:Rye,serif;font-weight:400;font-size:22px}
+.list span{color:var(--soft);font-size:16px;text-align:right}
+.list a:hover span{color:#f0d7d2}
+@media(max-width:820px){.main .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="main" id="mainmission"><div class="wrap">
+<section class="sec main" id="mainmission"><div class="wrap grid">
   <div>
-    <div class="tag"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#c79a32" stroke="#7d5a12" stroke-width="2"/><path d="M20 11l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="#f7e3a3"/></svg>Main story mission</div>
+    <div class="lab">Main mission</div>
     <h2>Growing Wirality</h2>
-    <p>In 2023 I stepped into the COO role. Since then, together, we've grown into a team of 50+, welcomed new brand partners, started new service lines and built the tools we run on.</p>
-    <p class="aside">I don't make the films; our creative team does. My part is the strategy, media and distribution that help the work reach people.</p>
-    <a class="go press" href="#ch6">Play Chapter VI →</a>
+    <p>COO since 2023. We've grown to 50+ people, added new brands and new service lines, and built our own tools.</p>
+    <p class="aside">I don't make the films. I work on the strategy, media and distribution around them.</p>
+    <a class="go press" href="#ch6">Play Chapter VI</a>
   </div>
-  <div class="mst">
-    <a href="#m-ch6-2" class="press"><b>New business</b><span>A team effort, from first call to pitch day</span></a>
-    <a href="#m-ch6-2" class="press"><b>New partners</b><span>Brands like Superkicks, Westin and DreamFolks joined us</span></a>
-    <a href="#m-ch6-1" class="press"><b>50+</b><span>People on the team, and growing</span></a>
-    <a href="#m-ch6-9" class="press"><b>New lines</b><span>UGC production and performance creative</span></a>
-  </div>
+  <ul class="list">
+    <li><a class="press" href="#m-ch6-1"><b>50+</b><span>People on the team</span></a></li>
+    <li><a class="press" href="#m-ch6-2"><b>New business</b><span>Built as a team</span></a></li>
+    <li><a class="press" href="#m-ch6-9"><b>New lines</b><span>UGC, performance creative</span></a></li>
+    <li><a class="press" href="#m-ch6-1"><b>Own tools</b><span>Project management, BD, CRM</span></a></li>
+  </ul>
 </div></section>
 
 <style>
-.paper{background:radial-gradient(120% 80% at 50% 0%,#f1e5c8,var(--pap) 60%,var(--pap2))}
-.sec{padding:clamp(44px,6vw,90px) 0}
-.rule{display:flex;align-items:center;gap:14px;color:var(--rust);margin-bottom:10px}
-.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--rust),transparent)}
-.sech{text-align:center;margin-bottom:26px}
-.sech h2{font-size:clamp(34px,5vw,58px)}
-.sech p{font-style:italic;color:var(--soft);margin:10px auto 0;max-width:56ch}
-.mapbox{position:relative;border:2px solid var(--ink);box-shadow:0 0 0 6px var(--pap),0 0 0 8px var(--ink);background:#e6d4ad;aspect-ratio:16/9}
+.sech{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sech h2{font-size:clamp(34px,4.6vw,52px)}
+.sech p{color:var(--soft);margin:0}
+.mapbox{position:relative;background:#e3d4b0;aspect-ratio:16/9;border:1px solid #4a443c}
 .mapbox svg{position:absolute;inset:0;width:100%;height:100%}
-.mapbox text{font-family:Rye,serif;fill:var(--ink)}
+.mapbox text{font-family:Rye,serif;fill:var(--pink)}
 .mapbox .rg{cursor:pointer;outline:none}
 .mapbox .rg .blob{transition:fill-opacity .2s}
-.mapbox .rg:hover .blob,.mapbox .rg:focus-visible .blob{fill-opacity:.6}
-.mapbox .rg:focus-visible .blob{stroke:#8e2b17;stroke-width:4}
+.mapbox .rg:hover .blob,.mapbox .rg:focus-visible .blob{fill-opacity:.5}
+.mapbox .rg:focus-visible .blob{stroke:#a3251c;stroke-width:4}
 .mapbox .pin{transition:transform .2s;transform-box:fill-box;transform-origin:center}
-.mapbox .rg:hover .pin{transform:scale(1.25)}
+.mapbox .rg:hover .pin{transform:scale(1.2)}
 .mapbox #rider{transition:transform .6s ease}
-.maplist{display:none;list-style:none;padding:0;margin:18px 0 0;gap:8px}
-.maplist a{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border:1px solid var(--soft);text-decoration:none;min-height:44px;align-items:center;background:#f3e8cc}
-.maplist a:hover{border-color:var(--rust)}
-@media(max-width:640px){.mapbox{aspect-ratio:4/3}.maplist{display:grid}.mapbox .sub2{display:none}}
+.maplist{display:none;list-style:none;padding:0;margin:14px 0 0}
+.maplist a{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);text-decoration:none;min-height:46px;align-items:center}
+.maplist a:hover{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12))}
+@media(max-width:640px){.mapbox{aspect-ratio:4/3}.maplist{display:block}.mapbox .sub2{display:none}}
 </style>
-<section class="sec paper" id="map"><div class="wrap">
-  <div class="sech"><div class="rule sc">The territory</div><h2>Twelve years of riding</h2><p>Every chapter of my career is a region on this map. Follow the trail, or tap a region to ride straight there.</p></div>
-  <div class="mapbox"><svg id="mapsvg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Map of six career regions joined by a trail"></svg></div>
+<section class="sec" id="map"><div class="wrap">
+  <div class="sech"><div><div class="lab">Map</div><h2>Six chapters</h2></div><p>2014 to now. Select a region.</p></div>
+  <div class="mapbox"><svg id="mapsvg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Map of six career chapters joined by a trail"></svg></div>
   <ol class="maplist" id="maplist"></ol>
 </div></section>
 
 <style>
-.chp{position:relative;border-top:2px solid var(--ink)}
-.card{background:var(--lea);color:var(--pap);text-align:center;padding:clamp(34px,5vw,64px) 16px;position:relative;overflow:hidden}
-.card::before{content:"";position:absolute;inset:10px;border:1px solid #6b5236;pointer-events:none}
-.card .num{font-family:Rye,serif;color:#c4513a;font-size:clamp(18px,2vw,22px);letter-spacing:.2em}
-.card h2{font-size:clamp(38px,6vw,76px);color:#f4e6c6;margin:10px 0}
-.card .meta{font-style:italic;color:#cdbb95}
-.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(22px,4vw,56px);padding:clamp(34px,5vw,64px) 0 24px}
-.journal{background:#f3e8cc;border:1px solid #c9b48a;padding:clamp(20px,3vw,34px);box-shadow:3px 4px 0 #c9b48a;transform:rotate(-.6deg);align-self:start;position:relative}
-.journal .date{font-style:italic;color:var(--soft);font-size:16px;border-bottom:1px solid #c9b48a;padding-bottom:6px;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px}
-.journal p{font-size:19px;line-height:1.6}
-.journal p:first-of-type::first-letter{font-family:Rye,serif;font-size:3.1em;float:left;line-height:.85;margin:6px 8px 0 0;color:var(--rust)}
-.journal svg{display:block;width:100%;height:110px;margin-top:8px}
-.missions h3{font-size:22px;margin-bottom:12px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.missions h3 span{font-family:"IM Fell English SC",serif;font-size:15px;color:var(--soft)}
-.ms{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.ms a{display:grid;grid-template-columns:40px minmax(0,1fr) auto 18px;gap:14px;align-items:center;text-decoration:none;border-bottom:1px solid var(--line);padding:12px 6px;min-height:60px;position:relative}
-.ms a:hover,.ms a:focus-visible{background:rgba(142,43,23,.08);padding-left:12px}
-.ms a::after{content:"›";font-family:Rye,serif;font-size:22px;color:var(--rust);transition:transform .2s}
-.ms a:hover::after{transform:translateX(4px)}
-.ms b{display:block;font-family:Rye,serif;font-weight:400;font-size:18px;line-height:1.2}
-.ms small{display:block;color:var(--soft);font-size:16px;font-style:italic}
-.ms em{font-style:normal;font-family:"IM Fell English SC",serif;font-size:15px;color:var(--rust);white-space:nowrap;text-align:right}
-.ms a.seen b::after{content:" ✔";color:#3d6b2a;font-family:Georgia,serif;font-size:15px}
-.ms .film{font-size:13px;color:#fff;background:var(--rust);padding:1px 6px;margin-left:6px;font-style:normal;vertical-align:2px;font-family:"IM Fell English SC",serif}
-.medal{width:36px;height:36px;transition:transform .25s}
-.ms a:hover .medal{transform:rotate(-12deg) scale(1.1)}
-.cnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 0 clamp(34px,5vw,56px)}
-.cnav a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border:2px solid var(--ink);text-decoration:none;font-family:"IM Fell English SC",serif;font-size:18px;background:#f3e8cc}
-.cnav a:hover{background:var(--ink);color:var(--pap)}
-.cnav a.nx{margin-left:auto;background:var(--ink);color:var(--pap)}
-.cnav a.nx:hover{background:var(--rust);border-color:var(--rust)}
-@media(max-width:860px){.body{grid-template-columns:minmax(0,1fr)}.journal{transform:none}}
-@media(max-width:480px){.ms a{grid-template-columns:34px minmax(0,1fr) 14px}.ms em{grid-column:2;grid-row:2;text-align:left}.ms a::after{grid-column:3;grid-row:1/3}}
+.chp{border-bottom:1px solid var(--line)}
+.card{text-align:center;padding:clamp(40px,6vw,76px) 16px clamp(26px,4vw,40px)}
+.card .num{font-family:"IM Fell English SC",serif;color:var(--red2);letter-spacing:.3em;font-size:16px}
+.card h2{font-size:clamp(40px,6.5vw,80px);margin:10px 0 8px}
+.card .meta{color:var(--soft)}
+.body{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);padding:8px 0 28px;align-items:start}
+.note{background:var(--pap);color:var(--pink);padding:20px 22px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.note .d{font-family:"IM Fell English SC",serif;letter-spacing:.08em;font-size:14px;color:#6e5c46;border-bottom:1px solid #c7b893;padding-bottom:6px;margin-bottom:10px}
+.note p{font-size:20px;line-height:1.5;margin:0;font-style:italic}
+.ms{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ms a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:14px;align-items:center;text-decoration:none;border-bottom:1px solid var(--line);padding:12px 14px;min-height:62px}
+.ms a:hover,.ms a:focus-visible{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12));outline:none}
+.ms b{display:block;font-family:Rye,serif;font-weight:400;font-size:19px;line-height:1.2}
+.ms small{display:block;color:var(--soft);font-size:15.5px}
+.ms a:hover small{color:#f0d7d2}
+.ms em{font-style:normal;font-family:"IM Fell English SC",serif;font-size:14px;letter-spacing:.06em;color:var(--soft);white-space:nowrap;text-align:right}
+.ms em.dd{color:#fff;background:var(--red);padding:2px 8px}
+.ms a.seen b::after{content:" ✓";color:var(--soft);font-family:Georgia,serif;font-size:14px}
+.medal{width:28px;height:28px}
+.cnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 0 clamp(36px,5vw,56px)}
+.cnav a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid #4a443c;text-decoration:none;font-family:"IM Fell English SC",serif;font-size:16px;letter-spacing:.06em;color:#cfc6b4}
+.cnav a:hover{background:var(--red);border-color:var(--red);color:#fff}
+.cnav a.nx{margin-left:auto}
+@media(max-width:860px){.body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.ms a{grid-template-columns:26px minmax(0,1fr)}.ms em{grid-column:2;text-align:left;justify-self:start}}
 </style>
 <main id="chapters"></main>
 
 <style>
-.prog{background:var(--lea);color:var(--pap)}
-.prog .sech p{color:#cdbb95}
-.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:2px;background:#4a3624;border:2px solid #4a3624}
-.pg div{background:var(--lea2);padding:18px 20px}
-.pg b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(30px,3.6vw,42px);color:var(--gold2);white-space:nowrap}
-.pg span{color:#cdbb95;font-size:16px}
-.bar{height:10px;background:#3a2818;margin-top:10px}.bar i{display:block;height:100%;background:var(--gold);transition:width .4s}
-.prog .note{font-style:italic;color:#a89571;font-size:15px;margin-top:12px;text-align:center}
-.prog .reset{background:none;border:0;color:#cdbb95;text-decoration:underline;cursor:pointer;font-style:italic;font-size:15px;padding:4px}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pg div{padding:18px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pg b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(28px,3.4vw,40px)}
+.pg span{color:var(--soft);font-size:16px}
+.bar{height:4px;background:#2c2823;margin-top:10px}.bar i{display:block;height:100%;background:var(--red2);transition:width .4s}
+.fine{color:var(--soft);font-size:15px;margin-top:12px}
+.fine button{background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;font-size:15px;padding:4px}
 </style>
-<section class="sec prog" id="prog"><div class="wrap">
-  <div class="sech"><div class="rule sc">Progress</div><h2>Story so far</h2><p>From 2014 to today. Still going.</p></div>
+<section class="sec" id="prog"><div class="wrap">
+  <div class="sech"><div><div class="lab">Progress</div><h2>Story so far</h2></div><p>2014 to now.</p></div>
   <div class="pg" id="pg"></div>
-  <p class="note">Figures are rounded ranges from Wirality case studies. <button class="reset" id="reset">Reset missions viewed</button></p>
+  <p class="fine">Figures are rounded ranges from Wirality case studies. <button id="reset">Reset viewed missions</button></p>
 </div></section>
 
 <style>
-.comp .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(22px,4vw,48px)}
-.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px}
-.tabs button{font-family:"IM Fell English SC",serif;font-size:18px;letter-spacing:.04em;background:none;border:1px solid var(--soft);color:var(--soft);padding:6px 16px;cursor:pointer;min-height:44px}
-.tabs button:hover{border-color:var(--ink);color:var(--ink)}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--pap);border-color:var(--ink)}
-.chint{font-style:italic;color:var(--soft);font-size:15px;margin:0 0 12px}
-.coll{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9.5em),1fr));gap:8px}
-.coll>*{border:1px solid var(--line);background:#f3e8cc;padding:10px 12px;font-size:16px;line-height:1.25;display:flex;gap:8px;align-items:flex-start;text-align:left;text-decoration:none;min-height:44px}
-.coll>*::before{content:"✦";color:var(--gold)}
-.coll a{cursor:pointer;border-color:var(--soft)}
-.coll a:hover,.coll a:focus-visible{background:var(--ink);color:var(--pap);border-color:var(--ink)}
-.coll a:hover::before{color:var(--gold2)}
-.box{border:2px solid var(--ink);padding:20px;background:#f3e8cc}
+.comp .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,48px)}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:12px}
+.tabs button{font-family:"IM Fell English SC",serif;font-size:17px;letter-spacing:.08em;background:none;border:0;border-bottom:2px solid transparent;color:var(--soft);padding:8px 14px;cursor:pointer;min-height:44px}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-pressed=true]{color:#fff;border-bottom-color:var(--red2)}
+.chint{color:var(--soft);font-size:15px;margin:0 0 12px}
+.coll{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10em),1fr));border-top:1px solid var(--line)}
+.coll>*{border-bottom:1px solid var(--line);padding:10px 12px;font-size:17px;line-height:1.25;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.coll a::after{content:"›";margin-left:auto;padding-left:8px;color:var(--soft)}
+.coll a:hover,.coll a:focus-visible{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12));outline:none}
+.box{border:1px solid var(--line);padding:20px;background:var(--bg2)}
 .box h3{font-size:22px;margin-bottom:12px}
 .arms{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
-.arms li{break-inside:avoid;padding:4px 0;border-bottom:1px dotted var(--line);font-size:17px}
+.arms li{break-inside:avoid;padding:5px 0;border-bottom:1px solid var(--line);font-size:17px}
 @media(max-width:860px){.comp .cols{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec paper comp" id="comp"><div class="wrap">
-  <div class="sech"><div class="rule sc">Compendium</div><h2>Collected along the trail</h2><p>The brands I've worked with, the tools I use and the awards the team picked up.</p></div>
+<section class="sec comp" id="comp"><div class="wrap">
+  <div class="sech"><div><div class="lab">Compendium</div><h2>Collected</h2></div><p>Brands, partners, press, awards and kit.</p></div>
   <div class="cols">
     <div><div class="tabs" id="ctabs" role="group" aria-label="Compendium sections"></div><p class="chint" id="chint"></p><div class="coll" id="coll"></div></div>
-    <div class="box"><h3>Satchel: tools of the trade</h3><ul class="arms" id="arms"></ul><p style="font-style:italic;color:var(--soft);font-size:16px;margin:14px 0 0">Plus a few tools I built myself to run the outfit (project management, BD and CRM), and AI-led processes rolling out across the agency.</p></div>
+    <div class="box"><h3>Kit</h3><ul class="arms" id="arms"></ul><p style="color:var(--soft);font-size:16px;margin:14px 0 0">Plus our own tools for project management, BD and CRM, and AI-led processes across the agency.</p></div>
   </div>
 </div></section>
 
 <style>
-.epi{background:var(--lea);color:var(--pap);text-align:center;padding:clamp(44px,6vw,80px) 16px;position:relative}
-.epi::before{content:"";position:absolute;inset:10px;border:1px solid #6b5236;pointer-events:none}
-.epi .num{font-family:Rye,serif;color:#c4513a;letter-spacing:.2em}
-.epi h2{font-size:clamp(38px,6vw,72px);color:#f4e6c6;margin:10px 0}
-.epi p{font-style:italic;color:#cdbb95;max-width:48ch;margin:0 auto 18px}
-.wanted{background:var(--lea);padding:0 16px clamp(44px,6vw,90px)}
-.poster{max-width:560px;margin:0 auto;background:radial-gradient(130% 100% at 50% 40%,#efe0bd,#d9c393 80%,#c4a971);color:#2a1a0e;text-align:center;padding:clamp(26px,4vw,44px) clamp(20px,4vw,44px);box-shadow:0 20px 40px rgba(0,0,0,.5);transform:rotate(1deg);position:relative;border:1px solid #9e8455;transition:transform .3s}
-.poster:hover{transform:rotate(0deg)}
-.poster::before,.poster::after{content:"";position:absolute;top:14px;width:12px;height:12px;border-radius:50%;background:#5a4630;box-shadow:inset 0 2px 2px rgba(0,0,0,.5)}
-.poster::before{left:14px}.poster::after{right:14px}
-.poster .w{font-family:Rye,serif;font-size:clamp(54px,10vw,92px);line-height:.9;color:#3a2412}
-.poster .by{font-family:"IM Fell English SC",serif;font-size:20px;letter-spacing:.1em;border-block:2px solid #3a2412;padding:4px 0;margin:10px 0 18px}
-.face{width:min(260px,75%);aspect-ratio:1;margin:0 auto 16px;border:3px solid #3a2412;background:#e9d7ad;overflow:hidden}
+.ct .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.poster{max-width:440px;width:100%;justify-self:center;background:radial-gradient(130% 100% at 50% 40%,#efe0bd,#d6bf8e 80%,#c2a76e);color:#2a1a0e;text-align:center;padding:28px 26px;box-shadow:0 20px 40px rgba(0,0,0,.6);transform:rotate(1deg);border:1px solid #9e8455;transition:transform .3s}
+.poster:hover{transform:rotate(0)}
+.poster .w{font-family:Rye,serif;font-size:clamp(50px,8vw,78px);line-height:.9;color:#3a2412}
+.poster .by{font-family:"IM Fell English SC",serif;font-size:17px;letter-spacing:.12em;border-block:2px solid #3a2412;padding:4px 0;margin:10px 0 16px}
+.face{width:min(230px,80%);aspect-ratio:1;margin:0 auto 14px;border:3px solid #3a2412;overflow:hidden;background:#e9d7ad}
 .face img{display:block;width:100%;height:100%;object-fit:cover}
-.poster .nm{font-family:Rye,serif;font-size:clamp(32px,5vw,46px)}
-.poster .for{font-style:italic;font-size:19px;margin:12px 0}
-.poster .rw{font-family:Rye,serif;font-size:clamp(24px,3.6vw,32px);color:var(--rust);margin:10px 0 18px}
-.mail{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;border:2px solid #3a2412;margin-top:10px}
-.mail a{display:flex;flex-direction:column;justify-content:center;font-size:19px;padding:8px 12px;text-decoration:none;min-height:52px;text-align:left;overflow-wrap:anywhere}
-.mail a small{font-family:"IM Fell English SC",serif;font-size:14px;color:#5e4a35;letter-spacing:.06em}
-.mail a:hover{background:#3a2412;color:#efe0bd}.mail a:hover small{color:#cdbb95}
-.mail button{border:0;border-left:2px solid #3a2412;background:#3a2412;color:#efe0bd;font-family:"IM Fell English SC",serif;font-size:16px;padding:0 14px;cursor:pointer;min-width:76px}
-.mail button:hover{background:var(--rust)}
-.links2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.links2 a{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid #3a2412;font-family:"IM Fell English SC",serif;font-size:17px;text-decoration:none;background:#3a2412;color:#efe0bd;padding:0 8px;text-align:center}.links2 a:hover{background:var(--rust);border-color:var(--rust)}
+.poster .nm{font-family:Rye,serif;font-size:clamp(28px,4vw,38px)}
+.poster .rw{font-family:Rye,serif;font-size:22px;color:#8e2b17;margin-top:10px}
+.ct h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:14px}
+.ct p{color:#cfc6b4}
+.mail{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid #4a443c;margin-top:10px}
+.mail a{display:flex;flex-direction:column;justify-content:center;font-size:19px;padding:8px 14px;text-decoration:none;min-height:56px;overflow-wrap:anywhere}
+.mail a small{font-family:"IM Fell English SC",serif;font-size:13px;color:var(--soft);letter-spacing:.08em}
+.mail a:hover{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12))}
+.mail button{border:0;border-left:1px solid #4a443c;background:transparent;font-family:"IM Fell English SC",serif;font-size:15px;letter-spacing:.06em;padding:0 16px;cursor:pointer;min-width:78px}
+.mail button:hover{background:var(--red)}
+.links2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.links2 a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--red);color:#fff;font-family:"IM Fell English SC",serif;font-size:16px;letter-spacing:.06em;text-decoration:none;padding:0 10px;text-align:center;border:1px solid var(--red)}
+.links2 a.o{background:transparent;border-color:#4a443c}
+.links2 a:hover{background:var(--red2);border-color:var(--red2)}
+footer{color:var(--soft);padding:22px max(4vw,16px);font-size:15px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1180px;margin:0 auto}
+footer a{color:var(--soft)}
+@media(max-width:820px){.ct .grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.links2{grid-template-columns:1fr}}
-footer{background:var(--lea);color:#a89571;border-top:1px solid #4a3624;padding:22px max(4vw,16px);font-size:15px;text-align:center;font-style:italic}
-footer a{color:#cdbb95}
 </style>
-<section class="epi" id="epilogue"><div class="num">EPILOGUE</div><h2>Still building</h2><p>Chapter VII is being written at Wirality. More brands, more growth, a bigger outfit. Want to ride along?</p><a class="go press" href="#wanted">Send word ↓</a></section>
-<section class="wanted" id="wanted">
-  <div class="poster">
-    <div class="w">Wanted</div>
-    <div class="by">By anyone with a problem worth solving</div>
-    <div class="face"><img src="face.jpg" alt="Karan Verma" width="420" height="420" loading="lazy"></div>
-    <div class="nm">Karan Verma</div>
-    <p class="for">Known for enjoying hard problems, building things that last and working with a great team.</p>
-    <div class="rw">Reward: a good conversation</div>
+<section class="sec ct" id="contact"><div class="wrap grid">
+  <div>
+    <div class="lab">Epilogue</div>
+    <h2>Still building</h2>
+    <p>Chapter VII is in progress at Wirality. If you're working on a brand and want to talk, write to me.</p>
     <div class="mail"><a href="mailto:karan@wirality.co"><small>Work</small>karan@wirality.co</a><button class="press" data-copy="karan@wirality.co">Copy</button></div>
     <div class="mail"><a href="mailto:thedigitalturk@gmail.com"><small>Personal</small>thedigitalturk@gmail.com</a><button class="press" data-copy="thedigitalturk@gmail.com">Copy</button></div>
-    <div class="links2"><a class="press" href="https://wirality.co/book.html" target="_blank" rel="noopener">Book an intro call ↗</a><a class="press" href="https://wirality.co/" target="_blank" rel="noopener">Visit Wirality ↗</a></div>
+    <div class="links2"><a class="press" href="https://wirality.co/book.html" target="_blank" rel="noopener">Book a call ↗</a><a class="press o" href="https://wirality.co/" target="_blank" rel="noopener">Wirality ↗</a></div>
   </div>
-</section>
-<footer>© 2026 Karan Verma · Bengaluru · Chapter VII is being written at Wirality. <a href="#top">Back to the title screen ↑</a></footer>
+  <div class="poster" id="wanted">
+    <div class="w">Wanted</div>
+    <div class="by">For a conversation</div>
+    <div class="face"><img src="face.jpg" alt="Karan Verma" width="420" height="420" loading="lazy"></div>
+    <div class="nm">Karan Verma</div>
+    <div class="rw">COO, Wirality</div>
+  </div>
+</div></section>
+<footer><span>© 2026 Karan Verma · Bengaluru</span><a href="#top">Title screen ↑</a></footer>
 
 <style>
-.ov{position:fixed;inset:0;z-index:60;background:rgba(10,6,3,.84);display:none;align-items:center;justify-content:center;padding:14px}
-.ov.on{display:flex;animation:fade .2s}
+.ov{position:fixed;inset:0;z-index:60;background:rgba(6,5,4,.9);display:none;align-items:center;justify-content:center;padding:12px}
+.ov.on{display:flex;animation:fade .18s}
 @keyframes fade{from{opacity:0}}
-.mc{width:100%;max-width:720px;max-height:min(92vh,960px);overflow:auto;background:var(--lea);color:var(--pap);border:1px solid #6b5236;position:relative;animation:rise .25s ease-out}
-@keyframes rise{from{transform:translateY(16px);opacity:0}}
-.mc .hd{text-align:center;padding:26px 56px 18px;border-bottom:2px solid var(--rust);background:linear-gradient(#1f150d,var(--lea))}
-.mc .hd .k{font-family:Rye,serif;font-size:clamp(28px,5vw,44px);color:#f4e6c6}
-.mc .hd .s{font-style:italic;color:#cdbb95;margin-top:6px}
-.mc .big{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
-.mc .big svg{width:64px;height:64px;animation:spin .7s ease-out}
+.mc{width:100%;max-width:760px;max-height:min(94vh,980px);display:flex;flex-direction:column;background:var(--bg);border:1px solid #3a352f;position:relative;animation:rise .22s ease-out}
+@keyframes rise{from{transform:translateY(12px);opacity:0}}
+.mc .sc2{overflow:auto;flex:1}
+.mc .hd{text-align:center;padding:30px 56px 22px;border-bottom:1px solid var(--line)}
+.mc .hd .k{font-family:"IM Fell English SC",serif;letter-spacing:.3em;color:var(--red2);font-size:15px}
+.mc .hd h2{font-size:clamp(30px,5vw,48px);margin:10px 0 6px}
+.mc .hd .s{color:var(--soft)}
+.mc .hd svg{width:54px;height:54px;margin-top:12px;animation:spin .6s ease-out}
 @keyframes spin{from{transform:rotateY(180deg) scale(.6)}}
-.mc .big span{font-family:"IM Fell English SC",serif;font-size:22px;color:var(--gold2);letter-spacing:.08em}
-.mc .in{padding:20px clamp(18px,4vw,34px) 22px;background:var(--pap);color:var(--ink)}
-.mc h3{font-family:"IM Fell English SC",serif;font-size:18px;letter-spacing:.06em;color:var(--rust);margin:16px 0 6px}
-.mc h2{font-size:clamp(22px,3vw,30px)}
-.obj{list-style:none;padding:0;margin:0}
-.obj li{display:flex;gap:10px;padding:5px 0;border-bottom:1px dotted var(--line)}
-.obj li::before{content:"✔";color:#3d6b2a;font-weight:700}
-.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9em),1fr));gap:8px;margin-top:6px}
-.st div{border:1px solid var(--line);background:#f3e8cc;padding:10px 12px}
-.st b{display:block;font-family:Rye,serif;font-weight:400;font-size:24px}
-.st span{font-size:15px;color:var(--soft)}
-.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:10px;margin-top:6px}
-.films a{display:block;text-decoration:none;border:1px solid var(--ink);background:#1b120b;color:#f4e6c6}
-.films .fr{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 50% 50%,#3a2818,#120a05);overflow:hidden}
-.films img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.35) contrast(1.05);transition:transform .3s,filter .3s}
-.films a:hover img{transform:scale(1.06);filter:none}
-.films .pl{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:var(--rust);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.5);transition:transform .2s}
-.films a:hover .pl{transform:scale(1.12)}
-.films .cap{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;font-family:"IM Fell English SC",serif;font-size:15px}
-.mfoot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
-.mfoot button{min-height:46px;padding:0 16px;border:2px solid var(--ink);background:#f3e8cc;cursor:pointer;font-family:"IM Fell English SC",serif;font-size:17px;white-space:nowrap}
-.mfoot button:hover{background:var(--ink);color:var(--pap)}
-.mfoot button:disabled{opacity:.35;cursor:default;background:#f3e8cc;color:var(--ink)}
-.mfoot .ct{text-align:center;font-style:italic;color:var(--soft);font-size:15px}
-.mfoot .ct kbd{font-family:inherit;border:1px solid var(--line);padding:0 4px;font-size:13px}
-.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid #6b5236;background:var(--lea);color:#f4e6c6;font-size:24px;cursor:pointer;z-index:2}
-.x:hover{background:var(--rust)}
-@media(max-width:520px){.mfoot{grid-template-columns:1fr 1fr}.mfoot .ct{grid-column:1/-1;grid-row:1}}
-.pause{position:fixed;inset:0;z-index:70;background:rgba(10,6,3,.92);display:none;overflow:auto;padding:clamp(20px,5vw,60px) 16px}
-.pause.on{display:block;animation:fade .2s}
-.pause .pin{max-width:760px;margin:0 auto;color:var(--pap)}
-.pause h2{font-size:clamp(34px,5vw,52px);color:#f4e6c6;margin-bottom:4px}
-.pause .pp{font-style:italic;color:#a89571;margin-bottom:18px}
-.pl2{list-style:none;margin:0;padding:0;border-top:1px solid #4a3624}
-.pl2 a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 8px;border-bottom:1px solid #4a3624;text-decoration:none;min-height:56px}
-.pl2 a:hover,.pl2 a:focus-visible{background:#2a1d12;padding-left:16px}
-.pl2 .n{font-family:Rye,serif;color:#c4513a;font-size:18px}
-.pl2 b{font-family:Rye,serif;font-weight:400;font-size:21px;color:#f4e6c6;display:block}
-.pl2 small{color:#a89571;font-style:italic;font-size:15px}
-.pl2 em{font-style:normal;font-family:"IM Fell English SC",serif;color:var(--gold2);font-size:15px;white-space:nowrap}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--pap);padding:10px 18px;border:1px solid var(--gold);font-family:"IM Fell English SC",serif;font-size:17px;opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.mc .in{padding:6px clamp(18px,4vw,36px) 24px}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row>.k{font-family:"IM Fell English SC",serif;letter-spacing:.1em;color:var(--soft);font-size:14px;padding-top:3px}
+.row p{margin:0}
+.row p+p{margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1px solid #4a443c;padding:2px 9px;font-size:15px}
+.st{list-style:none;margin:0;padding:0}
+.st li{display:flex;align-items:baseline;gap:10px;padding:3px 0}
+.st li::after{content:"";order:2;flex:1;border-bottom:1px dotted #5a544b;transform:translateY(-4px)}
+.st span{order:1;color:#cfc6b4}
+.st b{order:3;font-family:Rye,serif;font-weight:400;font-size:20px;text-align:right}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px}
+.films a{display:block;text-decoration:none;border:1px solid #3a352f;background:#000}
+.films .fr{position:relative;aspect-ratio:16/9;background:#1a1714;overflow:hidden}
+.films img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.4) contrast(1.05);transition:filter .3s,transform .3s}
+.films a:hover img{filter:none;transform:scale(1.05)}
+.films .pl{position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.films .cap{padding:7px 10px;font-family:"IM Fell English SC",serif;font-size:14px;letter-spacing:.04em;display:flex;justify-content:space-between;gap:6px}
+.pbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px clamp(14px,3vw,24px);border-top:1px solid var(--line);background:#0f0e0c;font-size:15px;color:#cfc6b4}
+.pbar .grp{display:flex;gap:6px;flex-wrap:wrap}
+.pbar button{display:inline-flex;align-items:center;min-height:40px;padding:0 10px;background:none;border:0;cursor:pointer;color:#cfc6b4}
+.pbar button:hover:not(:disabled){color:#fff;background:var(--red)}
+.pbar button:disabled{opacity:.35;cursor:default}
+.pbar .ct{color:var(--soft)}
+.x{position:absolute;top:10px;right:10px;width:42px;height:42px;border:1px solid #3a352f;background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;z-index:2}
+.x:hover{background:var(--red)}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr);gap:4px}.pbar .ct{display:none}}
+.pause{position:fixed;inset:0;z-index:70;background:rgba(6,5,4,.94);display:none;overflow:auto;padding:clamp(20px,6vw,72px) 16px}
+.pause.on{display:block;animation:fade .18s}
+.pause .pin{max-width:620px;margin:0 auto;position:relative}
+.pause h2{font-size:clamp(36px,5vw,52px);margin-bottom:18px}
+.pl2{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pl2 a{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);text-decoration:none;min-height:54px}
+.pl2 a:hover,.pl2 a:focus-visible{background:linear-gradient(90deg,var(--red),rgba(163,37,28,.12));outline:none}
+.pl2 .n{font-family:"IM Fell English SC",serif;color:var(--soft);letter-spacing:.08em}
+.pl2 b{font-family:Rye,serif;font-weight:400;font-size:20px;display:block}
+.pl2 small{color:var(--soft);font-size:15px}
+.pl2 em{font-style:normal;color:var(--soft);font-size:15px;white-space:nowrap}
+.pause .pbar{margin-top:16px;border:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:#000;color:var(--ink);padding:10px 18px;border:1px solid #4a443c;font-family:"IM Fell English SC",serif;letter-spacing:.06em;opacity:0;pointer-events:none;transition:.25s;z-index:80}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--gold2);border:2px solid var(--gold);font-family:Rye,serif;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;background:rgba(10,9,8,.9);color:var(--ink);border:1px solid #4a443c;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
 .totop.on{opacity:1;pointer-events:auto}
-.totop:hover{transform:translateY(-3px)}
+.totop:hover{background:var(--red)}
 </style>
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mc" id="mc"></div></div>
 <div class="pause" id="pause" role="dialog" aria-modal="true" aria-label="Pause menu"><div class="pin">
   <button class="x press" id="closeMenu" aria-label="Close menu">×</button>
-  <h2>Paused</h2><p class="pp">Pick where to ride. Press Esc to resume.</p>
+  <div class="lab">Paused</div><h2>Menu</h2>
   <ol class="pl2" id="plist"></ol>
+  <div class="pbar sc"><span><span class="key">Esc</span>Resume</span><span><span class="key">Tab</span>Move</span></div>
 </div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <button class="totop" id="totop" aria-label="Back to the title screen">↑</button>
@@ -383,136 +356,150 @@ footer a{color:#cdbb95}
 {
 const YT=id=>"https://www.youtube.com/watch?v="+id;
 const C=[
- {id:"ch1",n:"I",t:"The Ledger",yr:"2014 – 2016",pl:"Finance Flats",ic:"ledger",
-  j:["I started in finance: tax at Tesco for the UK expats team, then EY.","Good training. I learnt how big companies run, how to build models that save time, and that people back you when you go the extra mile. But I always wanted marketing."],
-  m:[{t:"The Expat Run",b:"Tesco",s:"Tax Analyst, UK expats team",tag:"Finance",o:["Handle tax and pay runs for senior expat colleagues","Build models and processes to speed up the workflow","Save a client money through sharper reporting"],r:[["Six figures","Saved for a client, in dollars"],["1+ year","On the expats team"]]},
-  {t:"The Big Four",b:"EY",s:"Senior Tax Analyst",tag:"Finance",o:["Step up to a senior analyst role","Decide what comes next"],r:[]}]},
- {id:"ch2",n:"II",t:"The Crossing",yr:"2017 – 2018",pl:"The Crossing",ic:"river",
-  j:["June 2017. I switched sectors and joined Wirality to learn marketing from scratch.","I sat with the creative team, learnt Meta and Google Ads, watched hours of funnel breakdowns and wrote reports so detailed that people found them annoying. Details matter."],
-  m:[{t:"Switch Sectors",b:"Wirality",s:"From finance to marketing",tag:"The switch",o:["Leave finance","Join a new-age agency","Start from zero"],r:[]},
-  {t:"Learn the Trade",b:"California Burrito · Corner House · Play · FSV Arena · The Open Box",s:"First clients, first campaigns",tag:"First campaigns",o:["Define audiences and run campaigns on Meta and Google","Use data to push creatives in a stronger direction","Report on why each post worked"],r:[["5","First brands"]]}]},
- {id:"ch3",n:"III",t:"Bottom of the Funnel",yr:"2018 – 2021",pl:"Funnel Canyon",ic:"funnel",
-  j:["I came into marketing through performance, where every rupee has to come back. It was a good place to learn.","With a small team, we built Wirality's performance practice: ROAS, CAC, LTV, CRO, Mixpanel and Appsflyer, for billion-dollar brands and bootstrapped ones. Lesson one: acquisition without retention doesn't last."],
-  m:[{t:"Cut the CAC",b:"Practo",s:"Diagnostics acquisition",tag:"Performance",o:["Cut diagnostics CAC to well under half of where it started","Fix the diagnostics web pages through CRO","Run content and performance together"],r:[["Halved+","CAC, target beaten"]]},
-  {t:"Milk Run",b:"Akshayakalpa",s:"Scaling a D2C dairy app",tag:"App growth",o:["Set up Facebook, Firebase, Mixpanel and Appsflyer SDKs","Acquire users on Google and Meta","Lift retention with cohort analysis","Spend a day at the Tiptur farm first"],r:[["75K+","New users"],["10K+","Daily active users"],["Millions","of YouTube views"]]},
-  {t:"Overseas Expedition",b:"Osmo (BYJU'S)",s:"US, Canada, UK, Australia",tag:"International",o:["Drive acquisition in four international markets","Back testimonial-led creative to win parents' trust","Scale across Google, Meta, YouTube and TikTok"],r:[["$ millions","Revenue scaled"],["500M+","Impressions"]]},
-  {t:"Three Launches",b:"OnePlus",s:"Launching three phones in 2019",tag:"Launches",o:["Segment by current model, buying cycle and culture","Plan launch media for upgrade seekers"],r:[["3","Models launched"],["Higher CTR","And a lower bounce rate"]]},
-  {t:"New Members",b:"CRED",s:"New customer acquisition",tag:"Acquisition",o:["Acquire new members for CRED"],r:[]},
-  {t:"Pay Week",b:"Gyan Dairy",s:"Gyan Fresh app, Uttar Pradesh",tag:"App growth",o:["Drive installs of the new delivery app","Create 'Pay Week' to lift sales in the first week of each month","Push subscription recharges"],r:[["40%+","More daily orders in four months"],["₹1 Cr+","Monthly digital revenue"]]}]},
- {id:"ch4",n:"IV",t:"The Big Screen",yr:"2020 – 2022",pl:"Brand Ridge",ic:"film",
-  j:["Covid hit hard. When it lifted, I picked up accounts and the digital team, and we built a small team of six.","Then came brand work. Our creative team made the films; I looked after the Truecaller and Fantasy Akhada accounts and worked on the digital strategy, media plans and distribution that got them seen. It taught me how much good planning matters."],
-  m:[{t:"Jam the Scam, Season Two",b:"Truecaller",s:"Diwali 2021, with Johny Lever",tag:"Brand film",o:["Scale #JamTheScam's distribution well beyond season one","Plan media across Meta, YouTube and publisher networks","Help the brand reach its strongest awareness yet"],r:[["1B+","Impressions"],["500M+","Unique reach"],["Strongest yet","Brand awareness for Truecaller"]],v:[["Khajjjur","A2LYM_yj9HA"],["Lol-ttery","js8vBEtHtGk"]]},
-  {t:"The Kidnapping",b:"Fantasy Akhada",s:"IPL 2022: #KhelTumharaAkhadaHumara",tag:"Brand film",o:["Set the digital strategy around the Harsha Bhogle 'kidnapping' stunt","Manage the Instagram live and the conversation that followed","Plan the rollout and distribution as the films dropped"],r:[["#1","Trending on Twitter for hours"],["3x","Downloads in 45 days"],["Global","Press coverage"]],v:[["Case study","U_XpzWAsjMA"],["Apharan","vFoiLwJngt4"],["Khel Shuru","8ub9f2T3L60"],["Bidesh ka Khel","jrQ5CUCVwNE"],["Mil ke Khelenge","f_U2Qc8S248"]]},
-  {t:"It's Not OK",b:"Truecaller",s:"Women's Day 2021",tag:"Social cause",o:["Widen the conversation on phone harassment","Plan distribution for the brand film across Meta and YouTube"],r:[["150M+","Impressions"],["#1","Trending on Twitter"],["Big jump","In web traffic in a week"]],v:[["#ItsNotOK","xqgkMvLxWC0"],["Brand film","BDwX-DdOKYE"]]},
-  {t:"Take the Right Call",b:"Truecaller",s:"Call Reason launch",tag:"Product launch",o:["Build the digital launch strategy for Call Reason","Plan media for two long-form films with alternate endings","Extend reach on social with UGC"],r:[["40M+","Impressions"],["400x+","YouTube subscribers"]],v:[["Film one","mQHpDK4GgsA"],["Film two","JwOWo_OItVs"]]},
-  {t:"Free Ki Firki",b:"Truecaller",s:"Jam the Scam, Diwali 2020",tag:"Brand film",o:["Set the digital strategy to build awareness of scam calls","Plan distribution for trailers, explainers and two main films","Build a property the brand can own"],r:[["25M+","Impressions"],["Season two","The series came back"]],v:[["Film one","FTOP5h6mH58"],["Film two","LHDBKr2zNKQ"]]},
-  {t:"Chhota SMS",b:"Truecaller",s:"Product launch, three films",tag:"Product launch",o:["Plan the digital launch for a new messaging feature","Distribute a three-film series"],r:[["3","Films"]],v:[["Film one","tw1R0ZCjjXQ"],["Flight or Fight","1z_RCKQb8T4"],["Film three","rOleUEweQVg"]]},
-  {t:"The Tradeshow",b:"AJIO Business",s:"Sambandam, India's biggest online tradeshow",tag:"Virtual event",o:["Take an offline retailer event online during Covid","Go regional with Onam and Diwali editions","Keep Tier 2 and Tier 3 retailers transacting"],r:[["₹40 Cr+","Revenue added"],["50K+","Retailer registrations"]]},
-  {t:"Not an Option",b:"cult.fit",s:"Fitness Is Not An Option, 2022",tag:"Brand",o:["Plan and run digital amplification for the brand campaign"],r:[]}]},
- {id:"ch5",n:"V",t:"Frontier Towns",yr:"2022 – 2025",pl:"Social Springs",ic:"town",
-  j:["Not just a performance guy anymore. Social became its own craft: a voice from day one, showing up daily and turning followers into footfall.","We got to work with some great brands here: Fastrack Stores from zero to 200K+ followers, Tanishq abroad, an AI-led creative system for Titan with no shoot assets, and launches for a gin, a card and a fizzy jeera drink."],
-  m:[{t:"From Zero",b:"Fastrack Stores",s:"Social that drives footfall",tag:"Social",o:["Start an account from zero","Run youth campaigns like Store of Love and #FastrackArtChallenge","Turn followers into store visits"],r:[["200K+","Followers in two years"],["Dozens","of UGC pieces from one challenge"]]},
-  {t:"Jee Hoke Free",b:"Bindu Jeera Fizz Masala",s:"Festive campaign 2024, South India",tag:"Festive",o:["Set the digital strategy for Jee Hoke Free","Plan media for the Kannada brand film across Instagram, Facebook and YouTube","Distribute the #OnRootWithBindu influencer series and festive content"],r:[["70M+","Impressions"],["2x+","The impressions target"],["60M+","Video views"]]},
-  {t:"No Shoot, No Problem",b:"Titan Watches Global",s:"An AI-led creative system",tag:"AI creative",o:["Work across performance, social and print","Set up an AI-led creative system with no shoot assets","Run monthly planning and delivery"],r:[]},
-  {t:"Across the Seas",b:"Tanishq IBD",s:"Middle East, Singapore, USA",tag:"International",o:["Carry Tanishq's design language to global audiences","Festival of Diamonds, Trunk Shows and Festival of Exchange"],r:[["3","Markets"]]},
-  {t:"Always On",b:"MobiKwik",s:"High-volume films and UGC reels",tag:"Social video",o:["Run a high-volume, video-first social plan","Keep the brand culturally active across platforms"],r:[]},
-  {t:"Forever Faster",b:"PUMA India",s:"Instagram management",tag:"Social",o:["Audit the channel and set the Instagram strategy","Shape the campaign plan with the team"],r:[]},
-  {t:"Launch Day",b:"Fi Money · Great Indian Gin",s:"Social from day one",tag:"Launches",o:["Launch the Fi card with a native surrogate account","Build Great Indian Gin's voice from launch"],r:[]}]},
- {id:"ch6",n:"VI",t:"The Operator",yr:"2023 – now",pl:"Wirality",ic:"star",
-  j:["2023. I became COO of Wirality.","Now the job is helping the whole outfit run well: operations, new business, P&L and people. We started a UGC line, rebuilt how we make performance creative, and I built a few tools to make our work easier. The team has more than doubled, and it's the people who make it work.","At Wirality we call it Art × Math: two teams, one engine. Media strategy and media creatives working hand in hand, made in-house."],
-  m:[{t:"Run the Outfit",b:"Wirality",s:"COO: operations, P&L and people",tag:"Operations",o:["Look after operations and the P&L","Build hiring and onboarding from scratch","Grow the team"],r:[["2x+","Team size"],["50+","People in the outfit"]]},
-  {t:"Pitch Season",b:"Superkicks · TableSpace · Westin · MobiKwik · Lux Cozi · DreamFolks",s:"New business, as a team",tag:"New business",o:["Work with the team on every new business pitch","Build a repeatable BD process everyone can use"],r:[["6+","Brands that chose to work with us, including Westin and Superkicks"]]},
-  {t:"Creative Is Targeting",b:"CRED",s:"Performance creatives",tag:"Perf creative",o:["Set the testing strategy for premium, aspirational creative","Push budget to the offers that were working"],r:[["Halved+","Cost per confirmed user"]]},
-  {t:"Hold the Line",b:"Superkicks",s:"Performance creatives for drops",tag:"Perf creative",o:["Run a high-volume creative testing plan","Hold ROAS for seven months"],r:[["~2x","ROAS, sustained"],["Halved","CAC"]]},
-  {t:"Cheaper Leads",b:"Shvasa · ASBL · Chanakya University",s:"Lead gen across categories",tag:"Lead gen",o:["Re-edit yoga sessions into lead ads (Shvasa)","Target Hyderabad by locality (ASBL)","Fill the admissions season (Chanakya)"],r:[["40–60%","Lower cost per lead"],["3x+","Chanakya CTR"]]},
-  {t:"The Weekend Rush",b:"Nandu's · DreamFolks · Simpl",s:"Offers and acquisition",tag:"Offers",o:["Plan weekday and weekend offers (Nandu's)","Set the acquisition strategy (DreamFolks, Simpl)"],r:[["3x","Weekend sales"],["30%+","Lower acquisition costs"]]},
-  {t:"Quick Commerce",b:"Bikaji",s:"Performance across quick-commerce platforms",tag:"Q-commerce",o:["Plan performance across Blinkit, Zepto, Instamart, Flipkart Minutes and BigBasket","Work with the team on listings, offers and visibility"],r:[]},
-  {t:"Platform Plays",b:"Truecaller · InMobi · InShorts · CTV",s:"Media beyond the usual feeds",tag:"Media",o:["Creator challenges and meme networks","Lock screen ads, and ads designed to ring like a phone call","Brand campaigns on CTV and premium platforms"],r:[]},
-  {t:"A New Line",b:"Fastrack Stores · Magniflex · Skore",s:"UGC video production",tag:"New service",o:["Spot the gap: performance needs volume","Build a high-margin UGC line"],r:[]}]}
+ {id:"ch1",n:"I",t:"The Ledger",yr:"2014 – 2016",pl:"Finance",note:"I started in tax. Tesco, then EY. Good grounding, wrong field.",
+  m:[{t:"The Expat Run",b:"Tesco",s:"Tax Analyst, UK expats team",tag:"Finance",brief:["Tax and payroll for senior UK expats. Built models to speed up the workflow.","Better reporting saved one client six figures in dollars."],r:[["Saved for a client","Six figures (USD)"]]},
+  {t:"The Big Four",b:"EY",s:"Senior Tax Analyst",tag:"Finance",brief:["Senior analyst on the tax team. Left in 2016 to move into marketing."],r:[]}]},
+ {id:"ch2",n:"II",t:"The Crossing",yr:"2017 – 2018",pl:"The switch",note:"In 2017 I joined Wirality to learn marketing from scratch.",
+  m:[{t:"Switch Sectors",b:"Wirality",s:"From finance to marketing",tag:"2017",brief:["Left finance. Joined Wirality, then a young Bengaluru agency, as a beginner."],r:[]},
+  {t:"Learn the Trade",b:"California Burrito · Corner House · Play · FSV Arena · The Open Box",s:"First clients",tag:"First campaigns",brief:["Audiences, Meta and Google Ads, funnels and reporting.","Post-by-post reports on what worked and why."],r:[["First brands","5"]]}]},
+ {id:"ch3",n:"III",t:"Bottom of the Funnel",yr:"2018 – 2021",pl:"Performance",note:"I learnt marketing where every rupee has to come back.",
+  m:[{t:"Cut the CAC",b:"Practo",s:"Diagnostics acquisition",tag:"Performance",
+    brief:["Practo had opened diagnostics across six segments at different price points. CAC was ₹1,500. It needed to be near ₹600 to justify the spend."],
+    d:{ins:"Traffic wasn't the problem. The diagnostics pages were losing people before they booked.",plan:["Fix the pages first, then scale. We reworked the diagnostics landing pages through CRO.","Content and performance ran together, with regular reporting to the Practo team."],media:["Google Search","Meta","Landing page CRO","Content"],hurdle:"Every rupee was going to pages that leaked.",learnt:"Fix the plumbing before you buy traffic."},
+    r:[["CAC","Under half, target beaten"]]},
+  {t:"Milk Run",b:"Akshayakalpa",s:"D2C dairy app",tag:"App growth",
+    brief:["Akshayakalpa had scaled through BigBasket, Swiggy and Supr Daily. Next: its own app. The brief was installs, active users and retention."],
+    d:{ins:"In dairy, people love the product, not the brand. They stay if the milk turns up on time.",plan:["Tracking before spend: we set up the Facebook, Firebase, Mixpanel and Appsflyer SDKs with their tech team.","Acquisition on Google and Meta. Cohorts in Mixpanel and Firebase to find drop-offs and fix them.","Before any of it, the team spent a day at the Tiptur farm and spoke to 100+ customers in stores."],media:["Google App campaigns","Dynamic app remarketing","Meta app installs","YouTube in-stream","YouTube discovery","Search and RLSA","Gmail ads"],hurdle:"A crowded, price-led category with plenty of choice.",learnt:"Fix the plumbing first. Then retention, then more acquisition."},
+    r:[["New users","75K+"],["Daily active users","10K+"],["YouTube views","Millions"]]},
+  {t:"Overseas Expedition",b:"Osmo (BYJU'S)",s:"US, Canada, UK, Australia",tag:"International",
+    brief:["Osmo makes hands-on learning games for kids. The mandate: user acquisition in four markets, August 2020 to February 2021."],
+    d:{ins:"Parents buy on trust. Other parents' testimonials did more than product claims.",plan:["Brand-led content for reach, testimonials for conversion.","Full funnel across Google, Meta, YouTube and TikTok, tuned by city and in-market audience."],media:["Google Search and RLSA","Google Display","Gmail ads","Dynamic app remarketing","Meta","YouTube","TikTok"],hurdle:"Selling a premium kids' product to parents in four countries, from Bengaluru.",found:"Gifting and apparel audiences converted best. New York, Chicago and LA led; Texas, Melbourne and Sydney grew.",learnt:"Let audience data decide where the creative goes."},
+    r:[["Revenue scaled","$ millions"],["Impressions","500M+"],["Revenue vs same period, 2020","Up"]]},
+  {t:"Pay Week",b:"Gyan Dairy",s:"Gyan Fresh app, Uttar Pradesh",tag:"App growth",
+    brief:["A Lucknow dairy brand with 70+ stores launched a delivery app during Covid. The brief: installs and retention."],
+    d:{ins:"Sales could be pulled forward at the start of each month.",plan:["Cohort-based targeting and content made for Uttar Pradesh.","Pay Week: a property for the first seven days of every month.","Analytics events coded into the new app so we could track retention properly."],media:["Google Display","Dynamic app remarketing","Meta app installs","Google App campaigns"],hurdle:"Moving a retail-first customer base online, mid-Covid.",learnt:"Give people a reason to come back on a fixed day."},
+    r:[["Daily orders, in four months","Up 40%+"],["Monthly digital revenue","₹1 Cr+"]]},
+  {t:"Three Launches",b:"OnePlus",s:"Three phones, 2019",tag:"Launches",brief:["Launch campaigns for three phone models. Audiences split by current model, buying cycle and culture."],r:[["Models launched","3"]]},
+  {t:"New Members",b:"CRED",s:"Acquisition",tag:"Acquisition",brief:["New member acquisition for CRED."],r:[]}]},
+ {id:"ch4",n:"IV",t:"The Big Screen",yr:"2020 – 2022",pl:"Brand",note:"Then came brand work. The creative team made the films. I worked on the strategy, media and distribution.",
+  m:[{t:"Jam the Scam",b:"Truecaller",s:"Season one, Diwali 2020",tag:"Brand film",
+    brief:["Scam calls spike during Diwali. Truecaller wanted people to know how to spot and block them."],
+    d:{ins:"Scam calls worry everyone, but the topic is dull. Comedy gets people to watch.",plan:["Jamie and Jessie Lever as Truecaller vigilantes, wasting scammers' time.","Trailers and explainers first to build intrigue, then two main films across platforms."],media:["YouTube in-stream","YouTube bumpers","YouTube discovery","Facebook","Instagram"],hurdle:"Long-form video, in the noisiest week of the year, on a short-form internet.",learnt:"Build a series, not a one-off. This one earned a second season."},
+    r:[["Impressions","25M+"],["Video views","Millions"],["View rate","Well above benchmark"]],v:[["Film one","FTOP5h6mH58"],["Film two","LHDBKr2zNKQ"]]},
+  {t:"Jam the Scam 2",b:"Truecaller",s:"Season two, Diwali 2021",tag:"Brand film",
+    brief:["The series came back bigger. Johny Lever joined Jamie and Jessie."],
+    d:{ins:"Season one built recall. Season two needed reach.",plan:["Scale distribution well beyond season one, built around the Diwali peak.","Two films, Khajjjur and Lol-ttery, each on a different Diwali scam."],media:["Facebook","Instagram","YouTube","Publisher networks"],hurdle:"All of it at once: talent, timelines, platforms and Diwali clutter.",learnt:"Reach compounds when the idea is already familiar."},
+    r:[["Impressions","1B+"],["Unique reach","500M+"],["Brand awareness","Truecaller's highest yet"]],v:[["Khajjjur","A2LYM_yj9HA"],["Lol-ttery","js8vBEtHtGk"]]},
+  {t:"It's Not OK",b:"Truecaller",s:"Women's Day 2021",tag:"Brand film",
+    brief:["Phone harassment of women had grown sharply. Truecaller wanted to widen the #ItsNotOK conversation it had started."],
+    d:{ins:"Women deal with calls and messages that cross the line every day. Most never talk about it.",plan:["One brand film, placed with care across Meta, YouTube and publisher networks."],media:["Facebook","Instagram","YouTube in-stream","YouTube bumpers","YouTube discovery","Publisher networks"],hurdle:"A sensitive subject. The tone had to hold on every placement.",learnt:"On sensitive topics, where an ad runs matters as much as what it says."},
+    r:[["Impressions","150M+"],["Twitter","Trended at #1"],["Web traffic","Big jump in a week"]],v:[["#ItsNotOK","xqgkMvLxWC0"],["Brand film","BDwX-DdOKYE"]]},
+  {t:"Take the Right Call",b:"Truecaller",s:"Call Reason launch, 2021",tag:"Product launch",
+    brief:["Truecaller told you who was calling. Call Reason told you why."],
+    d:{ins:"Users were asking for it. They wanted to know why someone was calling before they picked up.",plan:["Two five-minute Bollywood-style films, each with two endings: accept the call, or decline it.","A social extension with UGC explained the feature."],media:["Facebook","Instagram","YouTube in-stream","YouTube bumpers","YouTube discovery"],hurdle:"Getting people to sit through five minutes. Twice.",learnt:"A feature launch can be a story if the feature solves a real moment."},
+    r:[["Impressions","40M+"],["YouTube subscribers","400x+"]],v:[["Film one","mQHpDK4GgsA"],["Film two","JwOWo_OItVs"]]},
+  {t:"The Kidnapping",b:"Fantasy Akhada",s:"IPL 2022, #KhelTumharaAkhadaHumara",tag:"Brand film",
+    brief:["A new fantasy sports app, launching into the IPL against much bigger rivals."],
+    d:{ins:"During IPL, every fantasy app buys the same attention. We needed people talking before any ad ran.",plan:["Harsha Bhogle was 'kidnapped' on an Instagram live. News picked it up.","Reactions were mixed. Then we dropped the films, and the stunt became the story.","Four films in all, cut for mobile and desktop."],media:["Meta","Twitter","YouTube","Publisher networks","Television"],hurdle:"IPL clutter. Every fantasy app was after the same eyeballs, most with bigger budgets.",learnt:"Earn the attention first. Then pay for reach."},
+    r:[["Twitter","#1 for hours"],["App downloads, 45 days","3x"],["Press","Global coverage"]],v:[["Case study","U_XpzWAsjMA"],["Apharan","vFoiLwJngt4"],["Khel Shuru","8ub9f2T3L60"],["Bidesh ka Khel","jrQ5CUCVwNE"],["Mil ke Khelenge","f_U2Qc8S248"]]},
+  {t:"Chhota SMS",b:"Truecaller",s:"Product launch, three films",tag:"Product launch",brief:["Launch of Chhota SMS. Three films on life with it and without it."],r:[],v:[["Film one","tw1R0ZCjjXQ"],["Flight or Fight","1z_RCKQb8T4"],["Film three","rOleUEweQVg"]]},
+  {t:"The Tradeshow",b:"AJIO Business",s:"Sambandam, 2020",tag:"Virtual event",brief:["Covid shut AJIO Business's offline retailer events. We took them online as Sambandam.","A microsite with live and recorded sessions, regional editions for Onam and Diwali, vernacular content and a hand-off to the AJIO Business app."],r:[["Revenue added","₹40 Cr+"],["Retailer registrations","50K+"]]},
+  {t:"Not an Option",b:"cult.fit",s:"Fitness Is Not An Option, 2022",tag:"Brand",brief:["Digital amplification for the campaign."],r:[]}]},
+ {id:"ch5",n:"V",t:"Frontier Towns",yr:"2022 – 2025",pl:"Social",note:"Social became its own discipline. We built brands on the feed, from launch day.",
+  m:[{t:"From Zero",b:"Fastrack Stores",s:"Social for retail",tag:"Social",brief:["Social for Fastrack's stores, built from zero. Campaigns like Store of Love and #FastrackArtChallenge. The goal was footfall."],r:[["Followers in two years","200K+"]]},
+  {t:"Jee Hoke Free",b:"Bindu Jeera Fizz Masala",s:"Festive 2024, South India",tag:"Festive",brief:["A festive push across South India: a Kannada brand film, an influencer travel series and festive content.","We planned the media and distribution."],r:[["Impressions","70M+"],["Against target","2x+"]]},
+  {t:"No Shoot",b:"Titan Watches Global",s:"AI-led creative",tag:"AI creative",brief:["Creative for performance, social and print, with no shoot assets. We built an AI-led system to make it."],r:[]},
+  {t:"Across the Seas",b:"Tanishq IBD",s:"Middle East, Singapore, USA",tag:"International",brief:["Creative for Tanishq's international business."],r:[["Markets","3"]]},
+  {t:"Always On",b:"MobiKwik",s:"Video for social",tag:"Social video",brief:["Steady, high-volume video: shoot films and UGC reels."],r:[]},
+  {t:"Forever Faster",b:"PUMA India",s:"Instagram",tag:"Social",brief:["Instagram strategy and content, from audit to campaign."],r:[]},
+  {t:"Launch Day",b:"Fi Money · Great Indian Gin",s:"Social from day one",tag:"Launches",brief:["Social from launch day for a fintech card and a gin."],r:[]}]},
+ {id:"ch6",n:"VI",t:"The Operator",yr:"2023 – now",pl:"Wirality",note:"In 2023 I became COO. The job now is helping the team do its best work.",
+  m:[{t:"Run the Outfit",b:"Wirality",s:"Operations, P&L, people",tag:"Operations",brief:["Operations, P&L and people. Hiring and onboarding, built from scratch.","I also build our internal tools: project management, BD and CRM."],r:[["People","50+"],["Team since 2023","More than doubled"]]},
+  {t:"Pitch Season",b:"Superkicks · TableSpace · Westin · MobiKwik · Lux Cozi · DreamFolks",s:"New business",tag:"New business",brief:["New business is a team effort here. These brands came on board."],r:[["New brand partners","6+"]]},
+  {t:"Creative Is Targeting",b:"CRED",s:"Performance creative",tag:"Perf creative",brief:["Performance creative for CRED. A premium look, and more budget behind the offers already working."],r:[["Cost per confirmed user","Halved+"]]},
+  {t:"Hold the Line",b:"Superkicks",s:"Performance creative",tag:"Perf creative",brief:["High-volume creative testing for sneaker drops."],r:[["ROAS, held for months","~2x"],["CAC","Halved"]]},
+  {t:"Cheaper Leads",b:"Shvasa · ASBL · Chanakya University",s:"Lead gen",tag:"Lead gen",brief:["Lead gen across yoga, real estate and education."],r:[["Cost per lead","40–60% lower"]]},
+  {t:"Weekend Rush",b:"Nandu's · DreamFolks · Simpl",s:"Offers and acquisition",tag:"Offers",brief:["Weekday and weekend offers for Nandu's. Acquisition for DreamFolks and Simpl."],r:[["Nandu's weekend sales","3x"]]},
+  {t:"Quick Commerce",b:"Bikaji",s:"Q-commerce",tag:"Q-commerce",brief:["Performance across Blinkit, Zepto, Instamart, Flipkart Minutes and BigBasket."],r:[]},
+  {t:"Platform Plays",b:"Truecaller · InMobi · InShorts · CTV",s:"Beyond the feed",tag:"Media",brief:["Creator challenges, meme networks, lock screen ads, ads that ring like a phone call, and brand campaigns on CTV."],r:[]},
+  {t:"A New Line",b:"Fastrack Stores · Magniflex · Skore",s:"UGC production",tag:"New service",brief:["Performance needed more creative, faster. We started a UGC production line."],r:[]}]}
 ];
-const ROLE={ch1:"Analyst on the finance side.",ch2:"Learning the trade: audiences, campaigns and reporting.",ch3:"Led a small performance team: strategy, media buying and optimisation.",ch4:"Account lead, working on the digital strategy, media planning and distribution. Wirality's creative team made the films.",ch5:"Account lead, working on the strategy, planning and distribution alongside Wirality's creative team, who made the content.",ch6:"As COO, one of the team on the pitch and the strategy; our creative and performance teams delivered the work."};
+const ROLE={ch1:"Analyst.",ch2:"New to the team, learning.",ch3:"Led a small performance team.",ch4:"Account lead: strategy, media and distribution. The creative team made the films.",ch5:"Account lead: strategy, planning and distribution.",ch6:"COO. Pitch and strategy; the teams delivered the work."};
 
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const store={get(){try{return JSON.parse(localStorage.getItem("kv-seen")||"[]")}catch(e){return[]}},set(a){try{localStorage.setItem("kv-seen",JSON.stringify(a))}catch(e){}}};
 let seen=new Set(store.get());
-const medal=g=>`<svg class="medal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="${g?"#c79a32":"#8a7a63"}" stroke="${g?"#7d5a12":"#4f4436"}" stroke-width="2"/><circle cx="20" cy="20" r="12.5" fill="none" stroke="${g?"#f1d27a":"#b8a98f"}" stroke-width="1.2"/><path d="M20 11l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="${g?"#f7e3a3":"#d3c7b2"}"/></svg>`;
-const T=t=>`<text x="230" y="TOP" font-size="22" font-style="italic" fill="#5e4a35" font-family="IM Fell English">${t}</text>`;
-const icons={
- ledger:`<g stroke="#2a1c10" fill="none" stroke-width="2"><rect x="40" y="18" width="120" height="80" rx="3"/><path d="M100 18v80M52 34h36M52 46h36M52 58h30M112 34h36M112 46h30M112 58h36M112 70h24"/></g>${T("debits, credits and a quiet itch").replace("TOP","66")}`,
- river:`<g stroke="#2a1c10" fill="none" stroke-width="2"><path d="M10 80c60-30 120 20 180-10s120 20 200-10"/><path d="M10 96c60-30 120 20 180-10s120 20 200-10" opacity=".5"/><path d="M180 70l30-40 30 40M196 70v-14h28v14"/></g><text x="270" y="40" font-size="22" font-style="italic" fill="#5e4a35" font-family="IM Fell English">June 2017</text>`,
- funnel:`<g stroke="#2a1c10" fill="none" stroke-width="2"><path d="M30 14h160l-60 50v34h-40v-34z"/><path d="M50 30h120M70 46h80"/></g>${T("ROAS · CAC · LTV").replace("TOP","46")}${T("start at the bottom").replace("TOP","76")}`,
- film:`<g stroke="#2a1c10" fill="none" stroke-width="2"><rect x="30" y="20" width="150" height="80" rx="4"/><path d="M30 34h150M30 86h150M42 20v14M62 20v14M82 20v14M102 20v14M122 20v14M142 20v14M162 20v14M42 86v14M62 86v14M82 86v14M102 86v14M122 86v14M142 86v14M162 86v14"/><path d="M96 48l20 12-20 12z" fill="#8e2b17"/></g>${T("strategy, media, distribution").replace("TOP","66")}`,
- town:`<g stroke="#2a1c10" fill="none" stroke-width="2"><path d="M20 98h260M30 98V60l25-20 25 20v38M90 98V50h50v48M150 98V66l20-16 20 16v32M200 98V56h60v42"/><path d="M100 50l15-14 15 14M214 70h12v12h-12zM234 70h12v12h-12z"/></g><text x="300" y="66" font-size="22" font-style="italic" fill="#5e4a35" font-family="IM Fell English">0 → 200K+</text>`,
- star:`<g stroke="#2a1c10" fill="none" stroke-width="2"><path d="M70 14l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z"/></g><text x="150" y="50" font-size="22" font-style="italic" fill="#5e4a35" font-family="IM Fell English">built with the team</text><text x="150" y="80" font-size="22" font-style="italic" fill="#5e4a35" font-family="IM Fell English">a team more than doubled</text>`
-};
+const medal=`<svg class="medal" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#c79a32" stroke="#6e4f10" stroke-width="2"/><circle cx="20" cy="20" r="12.5" fill="none" stroke="#f1d27a" stroke-width="1.2"/><path d="M20 11l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="#f7e3a3"/></svg>`;
 
 const ALL=[];C.forEach((c,ci)=>c.m.forEach((m,mi)=>ALL.push({ci,mi,key:`m-${c.id}-${mi+1}`})));
 const keyOf=(ci,mi)=>`m-${C[ci].id}-${mi+1}`;
 
 $("chapters").innerHTML=C.map((c,ci)=>`<section class="chp" id="${c.id}">
  <div class="card"><div class="num">CHAPTER ${c.n}</div><h2>${esc(c.t)}</h2><div class="meta">${c.yr} · ${esc(c.pl)}</div></div>
- <div class="paper"><div class="wrap"><div class="body">
-  <article class="journal"><div class="date"><span>Journal</span><span>${c.yr}</span></div>${c.j.map(p=>`<p>${esc(p)}</p>`).join("")}<svg viewBox="0 0 520 110" aria-hidden="true">${icons[c.ic]}</svg></article>
-  <div class="missions"><h3>Missions <span>${c.m.length} completed</span></h3><ul class="ms">${c.m.map((m,mi)=>`<li><a class="press" href="#${keyOf(ci,mi)}" data-k="${keyOf(ci,mi)}">${medal(true)}<span><b>${esc(m.t)}</b><small>${esc(m.b)} · ${esc(m.s)}${m.v?`<span class="film">▶ ${m.v.length===1?"film":m.v.length+" films"}</span>`:""}</small></span><em>${esc(m.tag)}</em></a></li>`).join("")}</ul></div>
+ <div class="wrap"><div class="body">
+  <div class="note"><div class="d">Journal · ${c.yr}</div><p>${esc(c.note)}</p></div>
+  <ul class="ms">${c.m.map((m,mi)=>`<li><a class="press" href="#${keyOf(ci,mi)}" data-k="${keyOf(ci,mi)}">${medal}<span><b>${esc(m.t)}</b><small>${esc(m.b)} · ${esc(m.s)}</small></span>${m.d?`<em class="dd">Full story</em>`:`<em>${esc(m.tag)}</em>`}</a></li>`).join("")}</ul>
  </div>
- <nav class="cnav" aria-label="Chapter navigation">${ci>0?`<a class="press" href="#${C[ci-1].id}">← Chapter ${C[ci-1].n}</a>`:`<a class="press" href="#map">← The map</a>`}${ci<C.length-1?`<a class="nx press" href="#${C[ci+1].id}">Ride to Chapter ${C[ci+1].n}: ${esc(C[ci+1].t)} →</a>`:`<a class="nx press" href="#prog">See the story so far →</a>`}</nav>
- </div></div></section>`).join("");
+ <nav class="cnav" aria-label="Chapter navigation">${ci>0?`<a class="press" href="#${C[ci-1].id}">← Chapter ${C[ci-1].n}</a>`:`<a class="press" href="#map">← Map</a>`}${ci<C.length-1?`<a class="nx press" href="#${C[ci+1].id}">Chapter ${C[ci+1].n}: ${esc(C[ci+1].t)} →</a>`:`<a class="nx press" href="#prog">Progress →</a>`}</nav>
+ </div></section>`).join("");
 
 const paintSeen=()=>{document.querySelectorAll(".ms a").forEach(a=>a.classList.toggle("seen",seen.has(a.dataset.k)));
- const gold=ALL.filter(x=>C[x.ci].m[x.mi].r.length).length;const n=[...seen].filter(k=>ALL.some(x=>x.key===k)).length;
- $("pg").innerHTML=[["6 / 6","Chapters played"],[ALL.length,"Missions"],["12","Years on the trail"],["40+","Brands worked with"],[`${n} / ${ALL.length}`,"Missions you've opened",n/ALL.length]].map(([a,b,p])=>`<div><b>${a}</b><span>${b}</span>${p!==undefined?`<div class="bar"><i style="width:${Math.round(p*100)}%"></i></div>`:""}</div>`).join("")};
+ const n=[...seen].filter(k=>ALL.some(x=>x.key===k)).length;const deep=ALL.filter(x=>C[x.ci].m[x.mi].d).length;
+ $("pg").innerHTML=[["6 / 6","Chapters"],[ALL.length,"Missions"],[deep,"Full stories"],["40+","Brands"],["12","Years"],[`${n} / ${ALL.length}`,"Missions you've opened",n/ALL.length]].map(([a,b,p])=>`<div><b>${a}</b><span>${b}</span>${p!==undefined?`<div class="bar"><i style="width:${Math.round(p*100)}%"></i></div>`:""}</div>`).join("")};
 paintSeen();
-$("reset").addEventListener("click",()=>{seen=new Set();store.set([]);paintSeen();toast("Missions viewed reset")});
+$("reset").addEventListener("click",()=>{seen=new Set();store.set([]);paintSeen();toast("Reset")});
 
-const R=[[180,690,"The Ledger","Finance Flats","ch1","#b98d4f"],[470,560,"The Crossing","River crossing","ch2","#7a9bb0"],[700,700,"Funnel Canyon","Bottom of the funnel","ch3","#b0623c"],[930,360,"Brand Ridge","The big screen","ch4","#7d6a9a"],[1180,600,"Social Springs","Frontier towns","ch5","#6f9a5a"],[1400,250,"Wirality","The operator","ch6","#c79a32"]];
+const R=[[180,690,"The Ledger","Finance","ch1","#b98d4f"],[470,560,"The Crossing","The switch","ch2","#7a9bb0"],[700,700,"Funnel Canyon","Performance","ch3","#b0623c"],[930,360,"Brand Ridge","Brand","ch4","#7d6a9a"],[1180,600,"Social Springs","Social","ch5","#6f9a5a"],[1400,250,"Wirality","COO","ch6","#c79a32"]];
 const RN=["I","II","III","IV","V","VI"];
-let mp=`<defs><pattern id="hat" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="8" stroke="#2a1c10" stroke-width="1" opacity=".18"/></pattern></defs><rect width="1600" height="900" fill="#e6d4ad"/>`;
-for(let i=0;i<9;i++){mp+=`<path d="M${-50+i*30} ${120+i*90} C 300 ${60+i*95}, 600 ${180+i*80}, 900 ${100+i*92} S 1400 ${160+i*85}, 1700 ${90+i*90}" fill="none" stroke="#8c7550" stroke-width="1" opacity=".35"/>`}
-mp+=`<path d="M560 0 C 520 160 620 300 520 440 S 400 700 470 900" fill="none" stroke="#6f8ea3" stroke-width="16" opacity=".55"/><path d="M560 0 C 520 160 620 300 520 440 S 400 700 470 900" fill="none" stroke="#e6d4ad" stroke-width="4" stroke-dasharray="2 18" opacity=".7"/>`;
+let mp=`<defs><pattern id="hat" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="8" stroke="#2a1c10" stroke-width="1" opacity=".18"/></pattern></defs><rect width="1600" height="900" fill="#e3d4b0"/>`;
+for(let i=0;i<6;i++){mp+=`<path d="M${-50+i*30} ${150+i*130} C 300 ${90+i*135}, 600 ${210+i*120}, 900 ${130+i*132} S 1400 ${190+i*125}, 1700 ${120+i*130}" fill="none" stroke="#8c7550" stroke-width="1" opacity=".3"/>`}
+mp+=`<path d="M560 0 C 520 160 620 300 520 440 S 400 700 470 900" fill="none" stroke="#7c97a8" stroke-width="14" opacity=".5"/>`;
 const mtn=(x,y,s)=>`<path d="M${x-40*s} ${y} L${x} ${y-60*s} L${x+40*s} ${y}Z" fill="#cdb78c" stroke="#2a1c10" stroke-width="2"/><path d="M${x} ${y-60*s} L${x+14*s} ${y} L${x+40*s} ${y}Z" fill="url(#hat)"/>`;
-[[860,320,1.3],[960,300,1.7],[1060,330,1.2],[820,370,.9],[1300,220,1],[1500,200,1.1],[300,250,.8],[220,300,1]].forEach(a=>mp+=mtn(...a));
-mp+=`<path d="${R.map(([x,y],i)=>(i?"L":"M")+x+" "+y).join(" ")}" fill="none" stroke="#8e2b17" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/>`;
-R.forEach(([x,y,t,s,id,col],i)=>{const c=C[i];mp+=`<a class="rg" href="#${id}" data-ch="${id}" aria-label="Chapter ${RN[i]}: ${t}, ${c.yr}, ${c.m.length} missions"><title>Chapter ${RN[i]}: ${c.t} (${c.yr}), ${c.m.length} missions</title><ellipse class="blob" cx="${x}" cy="${y}" rx="150" ry="95" fill="${col}" fill-opacity=".32" stroke="#2a1c10" stroke-width="1.5" stroke-dasharray="4 6"/><g class="pin"><circle cx="${x}" cy="${y}" r="24" fill="#2a1c10"/><text x="${x}" y="${y+8}" text-anchor="middle" font-size="22" style="fill:#f1d27a">${RN[i]}</text></g><text x="${x}" y="${y-38}" text-anchor="middle" font-size="34" paint-order="stroke" stroke="#e6d4ad" stroke-width="8">${t}</text><text class="sub2" x="${x}" y="${y+60}" text-anchor="middle" font-size="22" font-family="IM Fell English" font-style="italic" paint-order="stroke" stroke="#e6d4ad" stroke-width="6" style="fill:#5e4a35">${s} · ${c.m.length} missions</text></a>`});
-mp+=`<g id="rider" transform="translate(${R[5][0]} ${R[5][1]})" aria-hidden="true" style="pointer-events:none"><circle r="34" fill="none" stroke="#8e2b17" stroke-width="3" stroke-dasharray="6 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle></g>`;
-mp+=`<g transform="translate(1440 760)" aria-hidden="true"><circle r="60" fill="#efe2c2" stroke="#2a1c10" stroke-width="2"/><path d="M0-52 L10 0 L0 52 L-10 0Z" fill="#2a1c10"/><path d="M-52 0 L0 -8 L52 0 L0 8Z" fill="#8e2b17"/><text y="-66" text-anchor="middle" font-size="22">N</text></g><text x="60" y="80" font-size="44">The Territory</text><text x="60" y="118" font-size="22" font-family="IM Fell English" font-style="italic" style="fill:#5e4a35">2014 to the present day · you are here: ●</text>`;
+[[860,320,1.3],[960,300,1.7],[1060,330,1.2],[1300,220,1],[1500,200,1.1],[260,280,.9]].forEach(a=>mp+=mtn(...a));
+mp+=`<path d="${R.map(([x,y],i)=>(i?"L":"M")+x+" "+y).join(" ")}" fill="none" stroke="#a3251c" stroke-width="4" stroke-dasharray="12 12" stroke-linecap="round"/>`;
+R.forEach(([x,y,t,s,id,col],i)=>{const c=C[i];mp+=`<a class="rg" href="#${id}" aria-label="Chapter ${RN[i]}: ${t}, ${c.yr}, ${c.m.length} missions"><title>Chapter ${RN[i]}: ${c.t} (${c.yr})</title><ellipse class="blob" cx="${x}" cy="${y}" rx="150" ry="95" fill="${col}" fill-opacity=".25" stroke="#2a1c10" stroke-width="1.2" stroke-dasharray="4 6"/><g class="pin"><circle cx="${x}" cy="${y}" r="22" fill="#2a1c10"/><text x="${x}" y="${y+7}" text-anchor="middle" font-size="20" style="fill:#e3d4b0">${RN[i]}</text></g><text x="${x}" y="${y-36}" text-anchor="middle" font-size="32" paint-order="stroke" stroke="#e3d4b0" stroke-width="8">${t}</text><text class="sub2" x="${x}" y="${y+56}" text-anchor="middle" font-size="22" font-family="IM Fell English" font-style="italic" paint-order="stroke" stroke="#e3d4b0" stroke-width="6" style="fill:#5e4a35">${s} · ${c.yr}</text></a>`});
+mp+=`<g id="rider" transform="translate(${R[5][0]} ${R[5][1]})" aria-hidden="true" style="pointer-events:none"><circle r="32" fill="none" stroke="#a3251c" stroke-width="3" stroke-dasharray="6 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle></g>`;
+mp+=`<g transform="translate(1440 770)" aria-hidden="true"><circle r="54" fill="#ece0c2" stroke="#2a1c10" stroke-width="2"/><path d="M0-46 L9 0 L0 46 L-9 0Z" fill="#2a1c10"/><path d="M-46 0 L0 -7 L46 0 L0 7Z" fill="#a3251c"/><text y="-60" text-anchor="middle" font-size="20">N</text></g>`;
 $("mapsvg").innerHTML=mp;
 const rider=$("rider");
-$("maplist").innerHTML=R.map(([, ,t,s,id],i)=>`<li><a class="press" href="#${id}"><span>${RN[i]}. ${t}</span><span style="font-style:italic;color:var(--soft)">${C[i].m.length} missions ›</span></a></li>`).join("");
+$("maplist").innerHTML=R.map(([, ,t,s,id],i)=>`<li><a class="press" href="#${id}"><span>${RN[i]}. ${t}</span><span style="color:var(--soft)">${C[i].yr} ›</span></a></li>`).join("");
 
-const plist=[["mainmission","★","Main mission","Growing Wirality",""],["map","✦","The territory","The map of all six chapters",""],...C.map(c=>[c.id,c.n,c.t,c.yr+" · "+c.pl,c.m.length+" missions"]),["prog","✦","Progress","Story so far",""],["comp","✦","Compendium","Brands, kit and trophies",""],["epilogue","✦","Epilogue","Still building",""],["wanted","✦","Wanted","Contact me",""],["top","↑","Title screen","Back to the start",""]];
-$("plist").innerHTML=plist.map(([id,n,t,s,e])=>`<li><a href="#${id}" data-close><span class="n">${n}</span><span><b>${esc(t)}</b><small>${esc(s)}</small></span><em>${e}</em></a></li>`).join("");
+const plist=[["mainmission","★","Main mission","Growing Wirality",""],["map","—","Map","Six chapters",""],...C.map(c=>[c.id,c.n,c.t,c.yr,c.m.length+" missions"]),["prog","—","Progress","Story so far",""],["comp","—","Compendium","Brands, partners, press, kit",""],["contact","—","Contact","Email or book a call",""],["top","↑","Title screen","",""]];
+$("plist").innerHTML=plist.map(([id,n,t,s,e])=>`<li><a href="#${id}" data-close><span class="n">${n}</span><span><b>${esc(t)}</b>${s?`<small>${esc(s)}</small>`:""}</span><em>${e}</em></a></li>`).join("");
 
-const tabs={Brands:["Truecaller","CRED","OnePlus","Practo","Osmo","BYJU'S","Akshayakalpa","Gyan","Simpl","Porter","Livguard","cult.fit","Fantasy Akhada","AJIO Business","PUMA","Fastrack","Titan","Tanishq","MobiKwik","Bindu","Superkicks","TableSpace","Westin","Lux Cozi","DreamFolks","Unbound","Go Colors","Magniflex","Supertails","ABInBev","Fi Money","Great Indian Gin","Shvasa","ASBL","Nandu's","Chanakya University","Gulf","Hustle by RCB","Bikaji","Smoor","Live Love Laugh","Skore","Tesco","EY"],Allies:["Meta Business Partner","Google Partner","InMobi","InShorts","MCanvas"],Press:["ET BrandEquity","afaqs!","exchange4media","Campaign India","Ads of the World","Marketing Mind","Mad Over Marketing"],Trophies:["One Show","ANA ECHO 2022","Kyoorius Creative 2021","Campaign DigitalCrest 2022","Goafest","SPOTT '22","Shark Awards '22","IDMA 2021","afaqs! Digies 2020","ICMA","The Maddies","DigiPlus '22","India Design Excellence"]};
+const tabs={Brands:["Truecaller","CRED","OnePlus","Practo","Osmo","BYJU'S","Akshayakalpa","Gyan","Simpl","Porter","Livguard","cult.fit","Fantasy Akhada","AJIO Business","PUMA","Fastrack","Titan","Tanishq","MobiKwik","Bindu","Superkicks","TableSpace","Westin","Lux Cozi","DreamFolks","Unbound","Go Colors","Magniflex","Supertails","ABInBev","Fi Money","Great Indian Gin","Shvasa","ASBL","Nandu's","Chanakya University","Gulf","Hustle by RCB","Bikaji","Smoor","Live Love Laugh","Skore","Tesco","EY"],Partners:["Meta Business Partner","Google Partner","InMobi","InShorts","MCanvas"],Press:["ET BrandEquity","afaqs!","exchange4media","Campaign India","Ads of the World","Marketing Mind","Mad Over Marketing"],Awards:["One Show","ANA ECHO 2022","Kyoorius Creative 2021","Campaign DigitalCrest 2022","Goafest","SPOTT '22","Shark Awards '22","IDMA 2021","afaqs! Digies 2020","ICMA","The Maddies","DigiPlus '22","India Design Excellence"]};
+const hints={Brands:"Select a brand to open its mission.",Partners:"Platform partners at Wirality.",Press:"Coverage of our work, including #JamTheScam and Bindu's Begin Again.",Awards:"Won by Wirality while I've been there."};
 const findM=b=>{const q=b.toLowerCase().replace("byju's","osmo").replace(/'/g,"");for(const x of ALL){const m=C[x.ci].m[x.mi];if((m.b+" "+m.t).toLowerCase().replace(/'/g,"").includes(q))return x.key}return null};
 let tab="Brands";
-const showT=()=>{$("ctabs").innerHTML=Object.keys(tabs).map(k=>`<button class="press" data-k="${k}" aria-pressed="${k===tab}">${k} (${tabs[k].length})</button>`).join("");
- $("chint").textContent={Brands:"Brands with a ✦ link open their mission. Tap one to jump in.",Allies:"Platform partners we work with at Wirality.",Press:"Where our work has been covered, including #JamTheScam and Bindu's Begin Again.",Trophies:"Awards won by Wirality during my time there."}[tab];
+const showT=()=>{$("ctabs").innerHTML=Object.keys(tabs).map(k=>`<button class="press" data-k="${k}" aria-pressed="${k===tab}">${k} ${tabs[k].length}</button>`).join("");
+ $("chint").textContent=hints[tab];
  $("coll").innerHTML=tabs[tab].map(x=>{const k=tab==="Brands"?findM(x):null;return k?`<a class="press" href="#${k}">${esc(x)}</a>`:`<div>${esc(x)}</div>`}).join("")};
 $("ctabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){tab=b.dataset.k;showT()}});showT();
 $("arms").innerHTML=["Meta Ads Manager","Google Ads","Google DV360","Amazon Ads","YouTube Ads","Mixpanel","Appsflyer","Firebase","Hotjar","Crazy Egg","Looker Studio","Supermetrics"].map(x=>`<li>${x}</li>`).join("");
 
 const ov=$("ov"),mc=$("mc"),pause=$("pause");let cur=-1,last=null,baseHash="";
-const thumb=id=>`https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
-const render=i=>{const {ci,mi,key}=ALL[i],c=C[ci],m=c.m[mi],g=m.r.length>0;
- mc.innerHTML=`<button class="x press" aria-label="Close mission">×</button><div class="hd"><div class="k" id="mt">Mission complete</div><div class="s">Chapter ${c.n} · ${esc(c.t)} · ${c.yr}</div><div class="big">${medal(true).replace(' class="medal"','')}<span>Completed</span></div></div>
- <div class="in"><h2>${esc(m.t)}</h2><p style="font-style:italic;color:var(--soft);margin:4px 0 0">${esc(m.b)} · ${esc(m.s)}</p>
- <h3>My role</h3><p>${esc(ROLE[c.id])}</p>
- <h3>Objectives</h3><ul class="obj">${m.o.map(o=>`<li>${esc(o)}</li>`).join("")}</ul>
- ${g?`<h3>What came of it</h3><div class="st">${m.r.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div>`:""}
- ${m.v?`<h3>Watch the films</h3><div class="films">${m.v.map(([t,id])=>`<a href="${YT(id)}" target="_blank" rel="noopener noreferrer"><div class="fr"><img src="${thumb(id)}" alt="" decoding="async" onerror="this.remove()"><span class="pl" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#fff"/></svg></span></div><div class="cap"><span>${esc(t)}</span><span aria-hidden="true">YouTube ↗</span></div></a>`).join("")}</div>`:""}
- <div class="mfoot"><button class="press" data-go="-1" ${i===0?"disabled":""}>← Previous</button><div class="ct">Mission ${i+1} of ${ALL.length} · <kbd>←</kbd> <kbd>→</kbd> to ride</div><button class="press" data-go="1" ${i===ALL.length-1?"disabled":""}>Next →</button></div></div>`;
- mc.scrollTop=0;seen.add(key);store.set([...seen]);paintSeen()};
+const row=(k,html)=>`<div class="row"><div class="k">${k}</div><div>${html}</div></div>`;
+const ps=a=>(Array.isArray(a)?a:[a]).map(p=>`<p>${esc(p)}</p>`).join("");
+const render=i=>{const {ci,mi,key}=ALL[i],c=C[ci],m=c.m[mi],d=m.d;
+ let body=row("Brief",ps(m.brief))+row("My role",`<p>${esc(ROLE[c.id])}</p>`);
+ if(d){body+=row("Insight",ps(d.ins))+row("Plan",ps(d.plan))+row("Media",`<div class="tags">${d.media.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`)+row("In the way",ps(d.hurdle));if(d.found)body+=row("Found",ps(d.found))}
+ if(m.r.length)body+=row("Result",`<ul class="st">${m.r.map(([l,v])=>`<li><span>${esc(l)}</span><b>${esc(v)}</b></li>`).join("")}</ul>`);
+ if(d)body+=row("Lesson",ps(d.learnt));
+ if(m.v)body+=row("Films",`<div class="films">${m.v.map(([t,id])=>`<a href="${YT(id)}" target="_blank" rel="noopener noreferrer"><div class="fr"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" decoding="async" onerror="this.remove()"><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#fff"/></svg></span></div><div class="cap"><span>${esc(t)}</span><span aria-hidden="true">↗</span></div></a>`).join("")}</div>`);
+ mc.innerHTML=`<button class="x press" aria-label="Close">×</button><div class="sc2"><div class="hd"><div class="k">MISSION COMPLETE</div><h2 id="mt">${esc(m.t)}</h2><div class="s">${esc(m.b)} · ${esc(m.s)}</div>${medal.replace(' class="medal"','')}</div><div class="in">${body}</div></div>
+ <div class="pbar sc"><div class="grp"><button data-go="-1" ${i===0?"disabled":""}><span class="key">←</span>Previous</button><button data-go="1" ${i===ALL.length-1?"disabled":""}><span class="key">→</span>Next</button></div><span class="ct">Chapter ${c.n} · ${i+1} of ${ALL.length}</span><button data-close-m><span class="key">Esc</span>Back</button></div>`;
+ mc.querySelector(".sc2").scrollTop=0;seen.add(key);store.set([...seen]);paintSeen()};
 const open=(i,push=true)=>{if(i<0||i>=ALL.length)return;if(cur<0){last=document.activeElement;baseHash=location.hash&&!location.hash.startsWith("#m-")?location.hash:""}cur=i;render(i);ov.classList.add("on");document.body.style.overflow="hidden";
  const h="#"+ALL[i].key;if(location.hash!==h){push?history.pushState(null,"",h):history.replaceState(null,"",h)}mc.querySelector(".x").focus()};
 const close=()=>{if(cur<0)return;const k=ALL[cur].key;cur=-1;ov.classList.remove("on");document.body.style.overflow="";if(location.hash.startsWith("#m-"))history.replaceState(null,"",location.pathname+location.search+(baseHash||""));
  const a=document.querySelector(`.ms a[data-k="${k}"]`);(last&&document.contains(last)?last:a)?.focus({preventScroll:true})};
 const fromHash=()=>{const h=location.hash.slice(1);const i=ALL.findIndex(x=>x.key===h);if(i>=0)open(i,false);else if(cur>=0)close()};
-document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#m-"]');if(a){e.preventDefault();if(pause.classList.contains("on"))closeMenu(false);open(ALL.findIndex(x=>x.key===a.getAttribute("href").slice(1)));}});
-ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest(".x"))close();const b=e.target.closest("[data-go]");if(b&&!b.disabled)open(cur+ +b.dataset.go,false)});
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#m-"]');if(a){e.preventDefault();if(pause.classList.contains("on"))closeMenu(false);open(ALL.findIndex(x=>x.key===a.getAttribute("href").slice(1)))}});
+ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest(".x,[data-close-m]")){close();return}const b=e.target.closest("[data-go]");if(b&&!b.disabled)open(cur+ +b.dataset.go,false)});
 addEventListener("hashchange",fromHash);addEventListener("popstate",fromHash);
 
-const openMenu=()=>{last=document.activeElement;pause.classList.add("on");document.body.style.overflow="hidden";pause.querySelector("a").focus()};
+const openMenu=()=>{last=document.activeElement;pause.classList.add("on");document.body.style.overflow="hidden";pause.querySelector(".pl2 a").focus()};
 const closeMenu=(refocus=true)=>{pause.classList.remove("on");document.body.style.overflow="";if(refocus)$("openMenu").focus()};
 $("openMenu").addEventListener("click",openMenu);$("closeMenu").addEventListener("click",()=>closeMenu());
 pause.addEventListener("click",e=>{if(e.target.closest("[data-close]"))closeMenu(false);else if(e.target===pause)closeMenu()});
@@ -524,15 +511,15 @@ document.addEventListener("keydown",e=>{
  if(e.target.closest("input,textarea"))return;
  if(e.key==="Escape"||e.key==="m"||e.key==="M"){e.preventDefault();openMenu()}});
 
-document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{const t=b.dataset.copy;try{await navigator.clipboard.writeText(t);toast("Copied "+t);b.textContent="Copied"}catch(err){toast(t)}setTimeout(()=>b.textContent="Copy",1800)}));
-let tt;const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2000)};
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{const t=b.dataset.copy;try{await navigator.clipboard.writeText(t);toast("Copied");b.textContent="Copied"}catch(err){toast(t)}setTimeout(()=>b.textContent="Copy",1800)}));
+let tt;const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),1800)};
 $("totop").addEventListener("click",()=>{$("top").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
 
 const menuLinks=[...document.querySelectorAll("#menu a")];
-$("menu").addEventListener("keydown",e=>{const i=menuLinks.indexOf(document.activeElement);if(i<0)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const n=(i+(e.key==="ArrowDown"?1:-1)+menuLinks.length)%menuLinks.length;menuLinks[n].focus()}});
-menuLinks.forEach(a=>a.addEventListener("mouseenter",()=>{menuLinks.forEach(x=>x.classList.toggle("on",x===a))}));
+$("menu").addEventListener("keydown",e=>{const i=menuLinks.indexOf(document.activeElement);if(i<0)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const n=(i+(e.key==="ArrowDown"?1:-1)+menuLinks.length)%menuLinks.length;menuLinks[n].focus();menuLinks.forEach(x=>x.classList.toggle("on",x===menuLinks[n]))}});
+menuLinks.forEach(a=>a.addEventListener("mouseenter",()=>menuLinks.forEach(x=>x.classList.toggle("on",x===a))));
 
-const secs=[["mainmission","Main mission","Growing Wirality"],["map","Map","The territory"],...C.map(c=>[c.id,"Chapter "+c.n,c.t]),["prog","Progress","Story so far"],["comp","Compendium","Collected along the trail"],["epilogue","Epilogue","Still building"],["wanted","Wanted","Reward: a good conversation"]];
+const secs=[["mainmission","Main mission","Growing Wirality"],["map","Map","Six chapters"],...C.map(c=>[c.id,"Chapter "+c.n,c.t]),["prog","Progress","Story so far"],["comp","Compendium","Collected"],["contact","Epilogue","Still building"]];
 const hud=$("hudc"),trail=$("trail"),totop=$("totop");let lastId="";
 const spy=()=>{let cs=secs[0];for(const s of secs){const el=$(s[0]);if(el&&el.getBoundingClientRect().top<140)cs=s}
  if(cs[0]!==lastId){lastId=cs[0];hud.innerHTML=`<b>${cs[1]}</b>${esc(cs[2])}`;const ri=R.findIndex(r=>r[4]===cs[0]);if(ri>=0)rider.setAttribute("transform",`translate(${R[ri][0]} ${R[ri][1]})`)}
