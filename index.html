@@ -248,8 +248,9 @@ button{font:inherit;color:inherit}
 .poster:hover{transform:rotate(0)}
 .poster .w{font-family:Rye,serif;font-size:clamp(50px,8vw,78px);line-height:.9;color:#3a2412}
 .poster .by{font-family:"IM Fell English SC",serif;font-size:17px;letter-spacing:.12em;border-block:2px solid #3a2412;padding:4px 0;margin:10px 0 16px}
-.face{width:min(230px,80%);aspect-ratio:1;margin:0 auto 14px;border:3px solid #3a2412;overflow:hidden;background:#e9d7ad}
+.face{position:relative;width:min(230px,80%);aspect-ratio:1;margin:0 auto 14px;border:3px solid #3a2412;overflow:hidden;background:#e9d7ad}
 .face img{display:block;width:100%;height:100%;object-fit:cover}
+.face .hat{position:absolute;inset:0;width:100%;height:100%}
 .poster .nm{font-family:Rye,serif;font-size:clamp(28px,4vw,38px)}
 .poster .rw{font-family:Rye,serif;font-size:22px;color:#8e2b17;margin-top:10px}
 .ct h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:14px}
@@ -281,7 +282,7 @@ footer a{color:var(--soft)}
   <div class="poster" id="wanted">
     <div class="w">Wanted</div>
     <div class="by">For a conversation</div>
-    <div class="face"><img src="face.jpg" alt="Karan Verma" width="420" height="420" loading="lazy"></div>
+    <div class="face"><img src="face.jpg" alt="Karan Verma, in a cowboy hat" width="420" height="420" loading="lazy"><svg class="hat" viewBox="0 0 420 420" aria-hidden="true"><ellipse cx="226" cy="168" rx="92" ry="10" fill="#000" opacity=".28"/><g transform="translate(0 4) rotate(4 224 120)"><path d="M158 128C154 84 162 46 190 36C206 31 214 44 224 40C234 44 244 31 262 36C288 46 294 84 290 128Z" fill="#2b1a0e"/><path d="M188 42C182 70 180 100 182 122M214 46C210 74 210 100 212 124M258 40C266 68 270 98 268 122" stroke="#5a3c22" stroke-width="2" fill="none" opacity=".7"/><path d="M159 114C206 122 246 122 290 114L291 130C246 138 206 138 158 130Z" fill="#120a04"/><path d="M70 108C80 132 120 142 170 140C192 139 208 136 224 136C240 136 256 139 278 140C328 142 368 132 378 108C388 134 364 160 304 162C266 164 246 156 224 156C202 156 182 164 144 162C84 160 60 134 70 108Z" fill="#24150b"/><path d="M96 146C150 154 300 154 352 146" stroke="#5a3c22" stroke-width="2" fill="none" opacity=".6"/></g></svg></div>
     <div class="nm">Karan Verma</div>
     <div class="rw">COO, Wirality</div>
   </div>
